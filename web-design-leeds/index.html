@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light" data-palette="hibiscus">
+<head>
+    <meta charset="UTF-8">
+    <!-- Sets theme (light/dark) and palette before first paint so there is no flash. Pink (Hibiscus) is the default. -->
+    <script>
+        (function () {
+            var d = document.documentElement;
+            var theme = 'light';
+            var palette = 'hibiscus';
+            try {
+                var stored = localStorage.getItem('theme');
+                theme = stored || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                var p = localStorage.getItem('palette');
+                // Seasonal palettes: christmas is live. To bring Halloween back next October, add "halloween"
+                // to this list and uncomment its button in the palette picker (search for HALLOWEEN).
+                if (/^(matcha|christmas|hibiscus)$/.test(p || '')) { palette = p; }
+            } catch (e) { }
+            d.setAttribute('data-theme', theme);
+            d.setAttribute('data-palette', palette);
+            d.classList.add('js');
+            setTimeout(function () {
+                if (!d.classList.contains('js-ready')) { d.classList.remove('js'); }
+            }, 5000);
+        })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fff6f6" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#131417" media="(prefers-color-scheme: dark)">
+
+    <!-- Traditional fallback favicon for older browsers -->
+    <link rel="shortcut icon" href="/images/favicon.ico">
+
+    <!-- Standard PNG favicons for modern browsers and Google Search -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+
+    <!-- Apple Touch Icon for iOS devices -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+    <title>Website Designers in Leeds &amp; West Yorkshire | No-Tea Studio</title>
+    <meta name="description" content="No-Tea Studio is a Leeds web design studio building custom, mobile-friendly websites for small businesses across Leeds, West Yorkshire and the UK. Packages from £50.">
+    <meta name="author" content="No-Tea Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://noteastudio.co.uk/web-design-leeds/">
+    <link rel="alternate" hreflang="en-GB" href="https://noteastudio.co.uk/web-design-leeds/">
+    <link rel="alternate" hreflang="x-default" href="https://noteastudio.co.uk/web-design-leeds/">
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:title" content="Website Designers in Leeds &amp; West Yorkshire | No-Tea Studio">
+    <meta property="og:description" content="Custom, mobile-friendly websites for small businesses in Leeds, West Yorkshire and across the UK. Transparent pricing from £50.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://noteastudio.co.uk/web-design-leeds/">
+    <meta property="og:site_name" content="No-Tea Studio">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:image" content="https://noteastudio.co.uk/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="No-Tea Studio: tailored website design.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Website Designers in Leeds &amp; West Yorkshire | No-Tea Studio">
+    <meta name="twitter:description" content="Custom, mobile-friendly websites for small businesses in Leeds, West Yorkshire and across the UK. Transparent pricing from £50.">
+    <meta name="twitter:image" content="https://noteastudio.co.uk/images/og-image.png">
+    <meta name="twitter:image:alt" content="No-Tea Studio: tailored website design.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="/home.css">
+    <link rel="stylesheet" href="/pages.css">
+    <!-- Structured data: local service and FAQ (FAQ text mirrors the visible FAQ below) -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "WebPage",
+            "@id": "https://noteastudio.co.uk/web-design-leeds/#webpage",
+            "url": "https://noteastudio.co.uk/web-design-leeds/",
+            "name": "Website Designers in Leeds & West Yorkshire | No-Tea Studio",
+            "description": "No-Tea Studio is a Leeds web design studio building custom, mobile-friendly websites for small businesses across Leeds, West Yorkshire and the UK. Packages from £50.",
+            "inLanguage": "en-GB",
+            "isPartOf": {
+                "@id": "https://noteastudio.co.uk/#website"
+            },
+            "about": {
+                "@id": "https://noteastudio.co.uk/#business"
+            },
+            "breadcrumb": {
+                "@id": "https://noteastudio.co.uk/web-design-leeds/#breadcrumb"
+            },
+            "mainEntity": {
+                "@id": "https://noteastudio.co.uk/web-design-leeds/#service"
+            },
+            "dateModified": "2026-12-04"
+        },
+        {
+            "@type": "Service",
+            "@id": "https://noteastudio.co.uk/web-design-leeds/#service",
+            "name": "Website design in Leeds and West Yorkshire",
+            "serviceType": "Website design",
+            "provider": {
+                "@id": "https://noteastudio.co.uk/#business"
+            },
+            "description": "Custom-coded, mobile-friendly website design and development for small businesses, sole traders and community groups in Leeds, West Yorkshire and across the UK.",
+            "areaServed": [
+                {
+                    "@type": "City",
+                    "name": "Leeds"
+                },
+                {
+                    "@type": "City",
+                    "name": "Bradford"
+                },
+                {
+                    "@type": "City",
+                    "name": "Wakefield"
+                },
+                {
+                    "@type": "City",
+                    "name": "Huddersfield"
+                },
+                {
+                    "@type": "City",
+                    "name": "Halifax"
+                },
+                {
+                    "@type": "AdministrativeArea",
+                    "name": "West Yorkshire"
+                },
+                {
+                    "@type": "Country",
+                    "name": "United Kingdom"
+                }
+            ],
+            "offers": [
+                {
+                    "@type": "Offer",
+                    "name": "Starter website",
+                    "price": "50",
+                    "priceCurrency": "GBP",
+                    "url": "https://noteastudio.co.uk/pricing/"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Standard website",
+                    "price": "250",
+                    "priceCurrency": "GBP",
+                    "url": "https://noteastudio.co.uk/pricing/"
+                },
+                {
+                    "@type": "Offer",
+                    "name": "Premium website",
+                    "price": "450",
+                    "priceCurrency": "GBP",
+                    "url": "https://noteastudio.co.uk/pricing/"
+                }
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://noteastudio.co.uk/web-design-leeds/#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://noteastudio.co.uk/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Web design in Leeds",
+                    "item": "https://noteastudio.co.uk/web-design-leeds/"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://noteastudio.co.uk/web-design-leeds/#faq",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Is No-Tea Studio a web designer based in Leeds?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. No-Tea Studio is a small web design studio based in Leeds, West Yorkshire, run by two Computer Science students, Vasile-Renato and Imran. We design and code every website ourselves, and we can meet Leeds clients in person."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Do you work with businesses outside Leeds?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. We work with businesses across West Yorkshire, including Bradford, Wakefield, Huddersfield and Halifax, and with clients anywhere in the UK. If you're in Leeds we can meet in person; everywhere else, we work together by email and online calls."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much does a website cost with a Leeds web designer?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "With No-Tea Studio, Starter websites start from £50, Standard websites from £250 and Premium websites from £450. Every quote is fixed and agreed up front, with no hidden fees."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How long does it take to build a small business website?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Starter sites typically take 1 to 2 weeks and Standard sites 3 to 5 weeks. Premium projects vary with their features, and we agree a clear timeline before we start."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Do you offer free websites for small businesses in Leeds?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "We offer a free website to a few small businesses and community groups in Leeds and Yorkshire. Places are limited and not guaranteed, and you can apply on our free website page."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Will my website be set up for Google and AI search?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Every site includes SEO foundations: page titles and descriptions, structured data, a sitemap, fast loading and mobile-friendly layouts, so search engines and AI assistants can understand what your business does and where."
+                    }
+                }
+            ]
+        }
+    ]
+}
+    </script>
+    </head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main">
+            <a class="brand" href="/" aria-label="No-Tea Studio, home">
+                <svg class="brand-mark brand-mark--tea" viewBox="20 44 150 94" aria-hidden="true">
+                    <ellipse class="cup-saucer" cx="80" cy="132" rx="62" ry="10" />
+                    <path class="cup-handle" d="M128 70c26-4 26 34-2 34" />
+                    <path class="cup-handle-in" d="M128 70c26-4 26 34-2 34" />
+                    <path class="cup-body" d="M28 56h104v16c0 30-22 52-52 52s-52-22-52-52z" />
+                    <ellipse class="cup-tea" cx="80" cy="56" rx="52" ry="9" />
+                </svg>
+                <svg class="brand-mark brand-mark--pumpkin" viewBox="6 12 148 132" aria-hidden="true">
+                    <ellipse class="pk-shadow" cx="80" cy="141" rx="56" ry="7" />
+                    <ellipse class="pk-rib pk-rib-o" cx="40" cy="89" rx="30" ry="44" />
+                    <ellipse class="pk-rib pk-rib-o" cx="120" cy="89" rx="30" ry="44" />
+                    <ellipse class="pk-rib pk-rib-m" cx="58" cy="91" rx="32" ry="48" />
+                    <ellipse class="pk-rib pk-rib-m" cx="102" cy="91" rx="32" ry="48" />
+                    <ellipse class="pk-rib pk-rib-c" cx="80" cy="92" rx="26" ry="50" />
+                    <path class="pk-vine" d="M92 30c10-8 22-4 24 6" />
+                    <path class="pk-stem" d="M72 46c-1-14 5-24 14-28l7 7c-5 4-6 10-5 21z" />
+                    <g class="pk-face">
+                        <path class="pk-eye" d="M46 80l16-14 6 20z" />
+                        <path class="pk-eye" d="M114 80l-16-14-6 20z" />
+                        <path d="M80 90l-7 12h14z" />
+                        <path d="M46 108l12 6 10-8 12 10 12-10 10 8 12-6c-6 18-22 24-34 24s-28-6-34-24z" />
+                    </g>
+                </svg>
+                <svg class="brand-mark brand-mark--tree" viewBox="22 -2 116 144" aria-hidden="true">
+                    <ellipse class="xt-shadow" cx="80" cy="141" rx="46" ry="6" />
+                    <rect class="xt-trunk" x="68" y="120" width="24" height="19" rx="3" />
+                    <path class="xt-tier xt-t3" d="M80 62L135 124Q107.5 134 80 124Q52.5 134 25 124z" />
+                    <path class="xt-tier xt-t2" d="M80 36L123 96Q101.5 105 80 96Q58.5 105 37 96z" />
+                    <path class="xt-tier xt-t1" d="M80 16L111 68Q95.5 76 80 68Q64.5 76 49 68z" />
+                    <path class="xt-string" d="M56 58Q80 70 104 58M48 86Q80 100 112 86" />
+                    <circle class="xt-lamp xt-lamp-a" cx="64" cy="61.3" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-b" cx="80" cy="64" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-a" cx="96" cy="61.3" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-b" cx="58" cy="89.7" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-a" cx="80" cy="93" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-b" cx="102" cy="89.7" r="3.2" />
+                    <circle class="xt-bauble xt-bau-r" cx="42" cy="115" r="5.5" />
+                    <circle class="xt-bauble xt-bau-g" cx="118" cy="113" r="5.5" />
+                    <circle class="xt-bauble xt-bau-b" cx="72" cy="45" r="4.6" />
+                    <g class="xt-face">
+                        <circle class="xt-eye" cx="65" cy="108" r="4.3" />
+                        <circle class="xt-eye" cx="95" cy="108" r="4.3" />
+                        <ellipse class="xt-cheek" cx="55" cy="116" rx="5.5" ry="3.4" />
+                        <ellipse class="xt-cheek" cx="105" cy="116" rx="5.5" ry="3.4" />
+                        <path class="xt-smile" d="M72 114q8 8 16 0" />
+                    </g>
+                    <path class="xt-star" d="M80.0 0.0L83.3 8.5L92.4 9.0L85.3 14.7L87.6 23.5L80.0 18.6L72.4 23.5L74.7 14.7L67.6 9.0L76.7 8.5z" />
+                </svg>
+                <span>No-Tea Studio</span>
+            </a>
+
+            <div class="nav-panel" id="nav-panel">
+                <ul class="nav-links">
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/pricing/">Pricing</a></li>
+                    <li><a href="/projects/">Projects</a></li>
+                    <li><a href="/bookings/#templates">Templates</a></li>
+                    <li><a href="/free-website/">Free Website</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm nav-cta" href="/bookings/">Book Us</a>
+            </div>
+
+            <div class="nav-tools">
+                <div class="palette">
+                    <button class="tool-btn palette-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="palette-pop" aria-label="Choose a colour palette">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5A6 6 0 0 1 6 13.5C6 9.2 12 3 12 3z" /></svg>
+                    </button>
+                    <div class="palette-pop" id="palette-pop" role="radiogroup" aria-label="Colour palette" hidden>
+                        <p class="palette-title">Pick your brew</p>
+                        <button type="button" role="radio" aria-checked="true" data-palette="hibiscus"><span class="swatch" style="--sw1:#c2255c;--sw2:#ffb703"></span>Hibiscus</button>
+                        <button type="button" role="radio" aria-checked="false" data-palette="matcha"><span class="swatch" style="--sw1:#3d6b2c;--sw2:#f4a6b8"></span>Matcha</button>
+                        <button type="button" role="radio" aria-checked="false" data-palette="christmas"><span class="swatch" style="--sw1:#b91c1c;--sw2:#1f7a45"></span>Christmas</button>
+                        <!-- HALLOWEEN (hidden until next October): uncomment this button and add "halloween" to the palette list in the head script to bring it back.
+                        <button type="button" role="radio" aria-checked="false" data-palette="halloween"><span class="swatch" style="--sw1:#e8590c;--sw2:#5b21b6"></span>Halloween</button>
+                        -->
+                    </div>
+                </div>
+
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+                    </svg>
+                </button>
+
+                <button class="tool-btn nav-burger" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><span></span></button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-hero" aria-labelledby="page-title">
+            <svg class="page-spark a" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" /></svg>
+            <svg class="page-spark b" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" /></svg>
+            <svg class="page-spark c" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z" /></svg>
+            <div class="spider" aria-hidden="true"><i class="spider-thread"></i><svg viewBox="0 0 32 30" aria-hidden="true"><path class="sp-leg" d="M11 16L3 10l-2 4M10 20L2 21l-1 5M12 23l-6 6M21 16l8-6 2 4M22 20l8 1 1 5M20 23l6 6" /><ellipse class="sp-body" cx="16" cy="20" rx="6.5" ry="7.5" /><circle class="sp-body" cx="16" cy="11" r="4.2" /><circle class="sp-eye" cx="14.5" cy="10.4" r="1.1" /><circle class="sp-eye" cx="17.5" cy="10.4" r="1.1" /></svg></div>
+            <span class="bat bat-a" aria-hidden="true"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M24 21l-3-7c-2 2-4 1-6-1-3 2-7 1-11 3 0-4 2-8 5-10-3 0-6 1-9 3C3 3 10 0 17 2c3 1 5 2 7 5c2-3 4-4 7-5 7-2 14 1 17 7-3-2-6-3-9-3 3 2 5 6 5 10-4-2-8-1-11-3-2 2-4 3-6 1z" /></svg></span>
+            <span class="bat bat-b" aria-hidden="true"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M24 21l-3-7c-2 2-4 1-6-1-3 2-7 1-11 3 0-4 2-8 5-10-3 0-6 1-9 3C3 3 10 0 17 2c3 1 5 2 7 5c2-3 4-4 7-5 7-2 14 1 17 7-3-2-6-3-9-3 3 2 5 6 5 10-4-2-8-1-11-3-2 2-4 3-6 1z" /></svg></span>
+            <span class="bat bat-c" aria-hidden="true"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M24 21l-3-7c-2 2-4 1-6-1-3 2-7 1-11 3 0-4 2-8 5-10-3 0-6 1-9 3C3 3 10 0 17 2c3 1 5 2 7 5c2-3 4-4 7-5 7-2 14 1 17 7-3-2-6-3-9-3 3 2 5 6 5 10-4-2-8-1-11-3-2 2-4 3-6 1z" /></svg></span>
+            <div class="container">
+                <nav aria-label="Breadcrumb">
+                <ol class="crumbs">
+                    <li><a href="/">Home</a></li>
+                    <li aria-current="page">Web design in Leeds</li>
+                </ol>
+            </nav>
+                <p class="eyebrow">Leeds &middot; West Yorkshire &middot; UK</p>
+                <h1 id="page-title">Website designers in <span class="hl">Leeds &amp; West Yorkshire.</span></h1>
+                <p class="lead">No-Tea Studio is a small Leeds web design studio. We design and hand-code tailored, mobile-friendly websites for small businesses, sole traders and community groups across West Yorkshire and the UK, from &pound;50.</p>
+            </div>
+        </section>
+
+        <div class="container page-section">
+            <div class="about-layout">
+                <aside class="rail" aria-label="On this page">
+                    <p class="rail-title">On this page</p>
+                    <ol>
+                        <li><a href="#at-a-glance">At a glance</a></li>
+                        <li><a href="#areas">Areas we cover</a></li>
+                        <li><a href="#who-for">Who we build for</a></li>
+                        <li><a href="#why-us">Why choose us</a></li>
+                        <li><a href="#local-work">Our work</a></li>
+                        <li><a href="#leeds-faq">Questions</a></li>
+                        <li><a href="#get-in-touch">Get in touch</a></li>
+                    </ol>
+                </aside>
+
+                <div class="about-body">
+                    <section id="at-a-glance" class="block block-pop reveal" aria-labelledby="glance-h">
+                        <h2 id="glance-h">No-Tea Studio at a glance</h2>
+                        <ul class="tick-list" style="margin-bottom:0">
+                            <li><strong>What we do:</strong> custom website design and development, with SEO foundations built in.</li>
+                            <li><strong>Where we are:</strong> Leeds, West Yorkshire. We meet Leeds clients in person and work with clients across West Yorkshire and the rest of the UK online.</li>
+                            <li><strong>Who we are:</strong> Vasile-Renato and Imran, two Computer Science students who write every site's code themselves.</li>
+                            <li><strong>Prices:</strong> Starter from &pound;50, Standard from &pound;250, Premium from &pound;450, with no hidden fees.</li>
+                            <li><strong>Timelines:</strong> Starter sites in 1 to 2 weeks, Standard sites in 3 to 5 weeks.</li>
+                            <li><strong>Replies:</strong> we aim to answer every enquiry within 24 hours.</li>
+                        </ul>
+                    </section>
+
+                    <section id="areas" class="block reveal" aria-labelledby="areas-h">
+                        <h2 id="areas-h">Areas we cover</h2>
+                        <p>We're based in Leeds and build websites for businesses all over West Yorkshire and the rest of the UK. If you're in Leeds, we're happy to meet you in person. Everywhere else, we work together by email and online calls, so distance is never a problem.</p>
+                        <ul class="cards-2" style="margin-top:1.2rem">
+                            <li class="mini-card"><strong>Leeds</strong> Our home city, from the city centre to Headingley, Chapel Allerton, Horsforth and beyond. In-person meetings available.</li>
+                            <li class="mini-card"><strong>Bradford &amp; Calderdale</strong> Including Halifax, Keighley and Shipley.</li>
+                            <li class="mini-card"><strong>Wakefield &amp; Kirklees</strong> Including Huddersfield, Dewsbury and Pontefract.</li>
+                            <li class="mini-card"><strong>Anywhere in the UK</strong> Remote projects, handled over email and online calls.</li>
+                        </ul>
+                    </section>
+
+                    <section id="who-for" class="block reveal" aria-labelledby="who-h">
+                        <h2 id="who-h">Who we build for</h2>
+                        <p style="margin-bottom:1rem">We're a great fit for local businesses that want a professional website without agency prices:</p>
+                        <ul class="tick-list" style="margin-bottom:0">
+                            <li>Sole traders and tradespeople who need to be found on Google and in AI search</li>
+                            <li>Hairdressers, florists, coaches, consultants and other service businesses</li>
+                            <li>Creatives and freelancers who want a portfolio (see our <a href="/bookings/#templates">portfolio templates</a>)</li>
+                            <li>Community groups and charities on a tight budget (see our <a href="/free-website/">free website offer</a>)</li>
+                        </ul>
+                    </section>
+
+                    <section id="why-us" class="block reveal" aria-labelledby="why-h">
+                        <h2 id="why-h">Why choose a small Leeds studio</h2>
+                        <ul class="cards-2">
+                            <li class="mini-card"><strong>Hand-written code</strong> No bloated page builders. Your site is built from scratch, so it loads fast and ranks well.</li>
+                            <li class="mini-card"><strong>Honest pricing</strong> Clear packages from &pound;50 and a fixed quote before we start.</li>
+                            <li class="mini-card"><strong>You're involved</strong> You see progress as we go and your feedback shapes every round.</li>
+                            <li class="mini-card"><strong>Open about AI</strong> We use AI as a helper and review everything. <a href="/about/#ai-use">Here's how</a>.</li>
+                        </ul>
+                    </section>
+
+                    <section id="local-work" class="block reveal" aria-labelledby="work-h">
+                        <h2 id="work-h">Our work</h2>
+                        <p>Our live client work includes <a href="https://floralsbyzaee.co.uk/">Florals by Zaee</a>, a floral business website, alongside concept sites for a garden business and a law firm. <a href="/projects/">See all our projects</a>.</p>
+                    </section>
+
+                    <section id="leeds-faq" class="block plain-faq reveal" aria-labelledby="faq-h">
+                        <h2 id="faq-h">Questions about web design in Leeds</h2>
+                        <div class="faq-list">
+                            <details name="faq">
+                                <summary>Is No-Tea Studio a web designer based in Leeds?</summary>
+                                <p>Yes. No-Tea Studio is a small web design studio based in Leeds, West Yorkshire, run by two Computer Science students, Vasile-Renato and Imran. We design and code every website ourselves, and we can meet Leeds clients in person.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Do you work with businesses outside Leeds?</summary>
+                                <p>Yes. We work with businesses across West Yorkshire, including Bradford, Wakefield, Huddersfield and Halifax, and with clients anywhere in the UK. If you're in Leeds we can meet in person; everywhere else, we work together by email and online calls.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>How much does a website cost with a Leeds web designer?</summary>
+                                <p>With No-Tea Studio, Starter websites start from £50, Standard websites from £250 and Premium websites from £450. Every quote is fixed and agreed up front, with no hidden fees.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>How long does it take to build a small business website?</summary>
+                                <p>Starter sites typically take 1 to 2 weeks and Standard sites 3 to 5 weeks. Premium projects vary with their features, and we agree a clear timeline before we start. See every package on our <a href="/pricing/">pricing page</a>.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Do you offer free websites for small businesses in Leeds?</summary>
+                                <p>We offer a free website to a few small businesses and community groups in Leeds and Yorkshire. Places are limited and not guaranteed, and you can apply on our free website page. <a href="/free-website/">See who qualifies</a>.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Will my website be set up for Google and AI search?</summary>
+                                <p>Yes. Every site includes SEO foundations: page titles and descriptions, structured data, a sitemap, fast loading and mobile-friendly layouts, so search engines and AI assistants can understand what your business does and where.</p>
+                            </details>
+                        </div>
+                    </section>
+
+                    <section id="get-in-touch" aria-labelledby="touch-h">
+                        <div class="cta-band reveal">
+                            <h2 id="touch-h">Looking for a web designer in Leeds?</h2>
+                            <p>Tell us about your business and we'll send a clear, fixed quote within 24 hours.</p>
+                            <div class="cta-actions">
+                                <a class="btn btn-light" href="/bookings/">Get a quote</a>
+                                <a class="btn btn-outline" href="/pricing/">See pricing</a>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="/" aria-label="No-Tea Studio, home">
+                        <svg class="brand-mark brand-mark--tea" viewBox="20 44 150 94" aria-hidden="true">
+                    <ellipse class="cup-saucer" cx="80" cy="132" rx="62" ry="10" />
+                    <path class="cup-handle" d="M128 70c26-4 26 34-2 34" />
+                    <path class="cup-handle-in" d="M128 70c26-4 26 34-2 34" />
+                    <path class="cup-body" d="M28 56h104v16c0 30-22 52-52 52s-52-22-52-52z" />
+                    <ellipse class="cup-tea" cx="80" cy="56" rx="52" ry="9" />
+                </svg>
+                <svg class="brand-mark brand-mark--pumpkin" viewBox="6 12 148 132" aria-hidden="true">
+                    <ellipse class="pk-shadow" cx="80" cy="141" rx="56" ry="7" />
+                    <ellipse class="pk-rib pk-rib-o" cx="40" cy="89" rx="30" ry="44" />
+                    <ellipse class="pk-rib pk-rib-o" cx="120" cy="89" rx="30" ry="44" />
+                    <ellipse class="pk-rib pk-rib-m" cx="58" cy="91" rx="32" ry="48" />
+                    <ellipse class="pk-rib pk-rib-m" cx="102" cy="91" rx="32" ry="48" />
+                    <ellipse class="pk-rib pk-rib-c" cx="80" cy="92" rx="26" ry="50" />
+                    <path class="pk-vine" d="M92 30c10-8 22-4 24 6" />
+                    <path class="pk-stem" d="M72 46c-1-14 5-24 14-28l7 7c-5 4-6 10-5 21z" />
+                    <g class="pk-face">
+                        <path class="pk-eye" d="M46 80l16-14 6 20z" />
+                        <path class="pk-eye" d="M114 80l-16-14-6 20z" />
+                        <path d="M80 90l-7 12h14z" />
+                        <path d="M46 108l12 6 10-8 12 10 12-10 10 8 12-6c-6 18-22 24-34 24s-28-6-34-24z" />
+                    </g>
+                </svg>
+                <svg class="brand-mark brand-mark--tree" viewBox="22 -2 116 144" aria-hidden="true">
+                    <ellipse class="xt-shadow" cx="80" cy="141" rx="46" ry="6" />
+                    <rect class="xt-trunk" x="68" y="120" width="24" height="19" rx="3" />
+                    <path class="xt-tier xt-t3" d="M80 62L135 124Q107.5 134 80 124Q52.5 134 25 124z" />
+                    <path class="xt-tier xt-t2" d="M80 36L123 96Q101.5 105 80 96Q58.5 105 37 96z" />
+                    <path class="xt-tier xt-t1" d="M80 16L111 68Q95.5 76 80 68Q64.5 76 49 68z" />
+                    <path class="xt-string" d="M56 58Q80 70 104 58M48 86Q80 100 112 86" />
+                    <circle class="xt-lamp xt-lamp-a" cx="64" cy="61.3" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-b" cx="80" cy="64" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-a" cx="96" cy="61.3" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-b" cx="58" cy="89.7" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-a" cx="80" cy="93" r="3.2" />
+                    <circle class="xt-lamp xt-lamp-b" cx="102" cy="89.7" r="3.2" />
+                    <circle class="xt-bauble xt-bau-r" cx="42" cy="115" r="5.5" />
+                    <circle class="xt-bauble xt-bau-g" cx="118" cy="113" r="5.5" />
+                    <circle class="xt-bauble xt-bau-b" cx="72" cy="45" r="4.6" />
+                    <g class="xt-face">
+                        <circle class="xt-eye" cx="65" cy="108" r="4.3" />
+                        <circle class="xt-eye" cx="95" cy="108" r="4.3" />
+                        <ellipse class="xt-cheek" cx="55" cy="116" rx="5.5" ry="3.4" />
+                        <ellipse class="xt-cheek" cx="105" cy="116" rx="5.5" ry="3.4" />
+                        <path class="xt-smile" d="M72 114q8 8 16 0" />
+                    </g>
+                    <path class="xt-star" d="M80.0 0.0L83.3 8.5L92.4 9.0L85.3 14.7L87.6 23.5L80.0 18.6L72.4 23.5L74.7 14.7L67.6 9.0L76.7 8.5z" />
+                </svg>
+                        <span>No-Tea Studio</span>
+                    </a>
+                    <p>Thoughtful, tailored websites built around the people and businesses they represent.</p>
+                </div>
+                <nav aria-label="Footer">
+                    <details class="footer-menu">
+                        <summary>Explore</summary>
+                    <ul class="footer-links">
+                        <li><a href="/about/">About</a></li>
+                        <li><a href="/pricing/">Pricing</a></li>
+                        <li><a href="/projects/">Projects</a></li>
+                        <li><a href="/bookings/#templates">Templates</a></li>
+                        <li><a href="/free-website/">Free Website</a></li>
+                        <li><a href="/bookings/">Book Us</a></li>
+                    </ul>
+                    </details>
+                </nav>
+                <div>
+                    <h2>Say hello</h2>
+                    <ul class="footer-links">
+                        <li><a href="mailto:info@noteastudio.co.uk">Email us</a></li>
+                        <li><a href="/privacy/">Privacy Notice</a></li>
+                        <li><a href="/web-design-leeds/">Leeds, West Yorkshire</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-base">
+                <p>&copy; 2026 No-Tea Studio. All rights reserved.</p>
+                <p data-halloween="Made in Leeds. Brewed with curiosity, haunted by zero jargon." data-christmas="Made in Leeds. Wrapped with care, with no jargon left under the tree.">Made in Leeds. Brewed with curiosity, served with a side of zero jargon.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="/theme-toggle.js"></script>
+    <script src="/cookie-consent.js"></script>
+    <script src="/home.js"></script>
+    <script src="/pages.js"></script>
+</body>
+</html>

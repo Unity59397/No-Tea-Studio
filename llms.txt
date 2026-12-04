@@ -1,0 +1,31 @@
+# No-Tea Studio
+
+> No-Tea Studio is a small web design studio based in Leeds, West Yorkshire, UK. It designs and hand-codes tailored, mobile-friendly websites for small businesses, sole traders, creatives and community groups in Leeds, across West Yorkshire (Bradford, Wakefield, Huddersfield, Halifax) and anywhere in the UK. Websites start from £50.
+
+Key facts:
+
+- Business type: website design and development studio (web designers)
+- Location: Leeds, West Yorkshire, England, UK
+- Areas served: Leeds (in-person meetings available), West Yorkshire (Bradford, Wakefield, Huddersfield, Halifax) and anywhere in the UK (by email and online calls)
+- Founders: Vasile-Renato (A-Level Computer Science student) and Imran (T-Level Digital Software Development student)
+- Approach: custom code written by the team, client feedback at every stage, open about using AI as a helper with everything reviewed by people
+- Pricing: Starter from £50 (3-5 pages), Standard from £250 (6-10 pages), Premium from £450 (10+ pages, e-commerce, advanced SEO); fixed quotes, no hidden fees
+- Timelines: Starter 1-2 weeks, Standard 3-5 weeks, Premium varies
+- Free website offer: a limited number of free websites for small businesses and community groups in Leeds and Yorkshire
+- Best fit: small businesses and solopreneurs (hairdressers, florists, coaches, consultants, tradespeople, creatives) who want a professional site without agency prices
+- Contact: the enquiry form at https://noteastudio.co.uk/bookings/ or the email address on the home page (replies within 24 hours)
+
+## Main pages
+
+- [Home](https://noteastudio.co.uk/): overview of services, process, work and FAQs
+- [Web design in Leeds & West Yorkshire](https://noteastudio.co.uk/web-design-leeds/): areas covered, prices, timelines and local FAQs
+- [Pricing](https://noteastudio.co.uk/pricing/): Starter, Standard and Premium packages compared
+- [Projects](https://noteastudio.co.uk/projects/): client work, including the live Florals by Zaee website, and concept sites
+- [Portfolio templates](https://noteastudio.co.uk/bookings/#templates): personal portfolio website templates to pick from when booking
+- [About](https://noteastudio.co.uk/about/): the team, how they work and how they use AI
+- [Free website](https://noteastudio.co.uk/free-website/): who qualifies for a free website and how to apply
+- [Book a project](https://noteastudio.co.uk/bookings/): request a quote
+
+## Optional
+
+- [Privacy notice](https://noteastudio.co.uk/privacy/)
