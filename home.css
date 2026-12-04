@@ -3463,3 +3463,58 @@ html[data-palette="christmas"] .site-footer::before {
 		padding-top: 1.7rem;
 	}
 }
+
+/* =====================================================================
+   Home: "Start your project" route cards (replaces the old home form)
+   Structure-only styles; restyle freely.
+   ===================================================================== */
+
+.path-cards {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.2rem;
+	margin-top: 2rem;
+}
+
+.path-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+	padding: 1.6rem;
+	border: 1.5px solid var(--c-line);
+	border-radius: 20px;
+	background: var(--c-surface);
+	color: var(--c-ink);
+	text-decoration: none;
+	transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.path-card:hover,
+.path-card:focus-visible {
+	border-color: var(--c-primary);
+	transform: translateY(-3px);
+}
+
+.path-card strong { font-size: 1.25rem; }
+.path-card-kicker { font-size: 0.85rem; font-weight: 700; color: var(--c-primary); }
+.path-card-go {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	margin-top: auto;
+	padding-top: 0.6rem;
+	font-weight: 700;
+	color: var(--c-primary);
+}
+.path-card-go svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+.path-direct { margin-top: 1.6rem; }
+
+@media (prefers-reduced-motion: reduce) {
+	.path-card { transition: none; }
+	.path-card:hover, .path-card:focus-visible { transform: none; }
+}
+
+@media (max-width: 860px) {
+	.path-cards { grid-template-columns: 1fr; }
+}

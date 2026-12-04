@@ -253,7 +253,7 @@
                     <li><a href="/about/">About</a></li>
                     <li><a href="/pricing/">Pricing</a></li>
                     <li><a href="/projects/">Projects</a></li>
-                    <li><a href="/templates/">Templates</a></li>
+                    <li><a href="/bookings/#templates">Templates</a></li>
                     <li><a href="/free-website/">Free Website</a></li>
                 </ul>
                 <a class="btn btn-primary btn-sm nav-cta" href="/bookings/">Book Us</a>
@@ -308,7 +308,7 @@
                     <p class="hero-copy">We design and build responsive websites that make your business easy to find, understand and contact. From a focused one-page launch to a larger custom site, every project is shaped around your goals, audience and budget.</p>
                     <p class="rotator-line">Websites that are <span class="rotator" data-words="friendly|fast|findable|plain-spoken|mobile-ready|yours" data-words-halloween="frightfully friendly|dead fast|findable|ghost-free|mobile-ready|yours" data-words-christmas="merry|friendly|fast|findable|gift-wrapped|yours">friendly</span>.</p>
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="#contact">Get a quote
+                        <a class="btn btn-primary" href="/bookings/">Get a quote
                             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
                         <a class="btn btn-ghost" href="#work">See our work</a>
                     </div>
@@ -600,91 +600,39 @@
             </div>
         </section>
 
-        <!-- ============ FREE WEBSITE PROMO ============ -->
-        <section class="section promo-section" aria-labelledby="promo-heading">
-            <div class="container">
-                <div class="promo reveal">
-                    <div class="promo-copy">
-                        <p class="eyebrow">Free website programme</p>
-                        <h2 id="promo-heading">Small business? You could get a free website.</h2>
-                        <p>We only offer a free website to a few small businesses, to help them expand and to help us build a stronger portfolio. There is no guarantee, but applying takes about five minutes.</p>
-                        <div class="promo-actions">
-                            <a class="btn btn-primary" href="/free-website/">See if you could apply
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-                            <a class="btn btn-ghost" href="/free-website/#apply">Apply now</a>
-                        </div>
-                    </div>
-                    <div class="promo-badge" aria-hidden="true">
-                        <span>&pound;0</span>
-                        <small>design and build</small>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ CONTACT ============ -->
+        <!-- ============ START YOUR PROJECT (routes to /bookings/ and /free-website/) ============ -->
         <section class="section" id="contact" aria-labelledby="contact-heading">
-            <div class="container contact-grid">
-                <div class="contact-intro reveal">
+            <div class="container">
+                <div class="section-head reveal">
                     <p class="eyebrow">Let's talk</p>
-                    <h2 id="contact-heading">Get in Touch</h2>
-                    <p>Tell us what you would like your website to do and we will prepare a quote. Not sure where to start? Pick the closest match and we'll get your message going.</p>
-
-                    <p class="chips-label" id="chips-label">What are you after?</p>
-                    <div class="chips" role="group" aria-labelledby="chips-label">
-                        <button class="chip" type="button" data-preset="onepage" aria-pressed="false">A one-page site</button>
-                        <button class="chip" type="button" data-preset="business" aria-pressed="false">A small business site</button>
-                        <button class="chip" type="button" data-preset="custom" aria-pressed="false">Something custom</button>
-                        <button class="chip" type="button" data-preset="unsure" aria-pressed="false">Not sure yet</button>
-                    </div>
-                    <p class="chips-hint">Pick one and we'll start your message for you. Edit it however you like.</p>
-
-                    <div class="direct">
-                        <span>Prefer email?</span>
-                        <a href="mailto:info@noteastudio.co.uk">info@noteastudio.co.uk</a>
-                        <button class="copy-btn" type="button" data-copy="info@noteastudio.co.uk">Copy</button>
-                    </div>
+                    <h2 id="contact-heading">Start your project</h2>
+                    <p>Pick the route that fits. Every route ends with a short form, and we aim to reply within 24 hours.</p>
                 </div>
-
-                <div class="form-card reveal" id="form-card">
-                    <div id="form-wrap">
-                        <h3>Tell us about your project</h3>
-                        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xbgrnyqe" method="POST">
-                            <input type="hidden" name="_subject" id="form-subject" value="New website enquiry">
-                            <div class="field">
-                                <label for="email">Email Address</label>
-                                <input type="email" id="email" name="email" placeholder="your.email@example.com" autocomplete="email" required aria-describedby="email-error">
-                                <p class="field-error" id="email-error"></p>
-                            </div>
-                            <div class="field">
-                                <label for="subject">Subject</label>
-                                <input type="text" id="subject" name="subject" placeholder="What is this about?" required aria-describedby="subject-error">
-                                <p class="field-error" id="subject-error"></p>
-                            </div>
-                            <div class="field">
-                                <label for="message">Message</label>
-                                <textarea id="message" name="message" placeholder="Tell us what you would like your website to do, including any ideas, features, or inspiration, and we will prepare a quote." rows="5" required aria-describedby="message-error"></textarea>
-                                <p class="field-error" id="message-error"></p>
-                            </div>
-                            <p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
-                            <div class="consent">
-                                <div class="consent-row">
-                                    <input type="checkbox" id="privacy-consent" name="privacy-consent" required aria-describedby="consent-error">
-                                    <label for="privacy-consent">I have read the <a href="/privacy/">Privacy Notice</a>.</label>
-                                </div>
-                                <p class="field-error" id="consent-error"></p>
-                            </div>
-                            <div class="form-status is-error" id="form-status" role="alert" hidden></div>
-                            <button type="submit" class="btn btn-primary" id="submit-btn">Get Quote</button>
-                        </form>
-                    </div>
-                    <div class="form-success" id="form-success" tabindex="-1" hidden>
-                        <div class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></div>
-                        <h3>Message sent. No tea spilled!</h3>
-                        <p>Thanks for getting in touch. We aim to reply within 24 hours.</p>
-                        <button class="btn btn-ghost btn-sm" type="button" id="send-another">Send another message</button>
-                    </div>
+                <div class="path-cards reveal">
+                    <a class="path-card" href="/bookings/?type=business#choose">
+                        <span class="path-card-kicker">Businesses &amp; sole traders</span>
+                        <strong>A business website</strong>
+                        <span>One page or several, tailored to your customers. Tell us what you need and we'll send a clear quote.</span>
+                        <span class="path-card-go">Get a quote <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+                    </a>
+                    <a class="path-card" href="/bookings/?type=portfolio#templates">
+                        <span class="path-card-kicker">Creatives, students &amp; job seekers</span>
+                        <strong>A portfolio from a template</strong>
+                        <span>Choose from six portfolio templates, from image-led galleries to one-page CVs, and we tailor it to you.</span>
+                        <span class="path-card-go">Browse templates <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+                    </a>
+                    <a class="path-card" href="/free-website/">
+                        <span class="path-card-kicker">Small businesses</span>
+                        <strong>A free website</strong>
+                        <span>We build a few sites a year for free for small businesses that qualify. Applying takes about five minutes.</span>
+                        <span class="path-card-go">See if you qualify <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+                    </a>
                 </div>
+                <p class="direct path-direct">
+                    <span>Prefer email?</span>
+                    <a href="mailto:info@noteastudio.co.uk">info@noteastudio.co.uk</a>
+                    <button class="copy-btn" type="button" data-copy="info@noteastudio.co.uk">Copy</button>
+                </p>
             </div>
         </section>
 
@@ -731,9 +679,9 @@
                     <h2 id="cta-heading">Ready when you are.</h2>
                     <p data-halloween="Bring a clear idea or just a vague feeling and we'll help shape it into a website you're proud of. Cauldron optional." data-christmas="Bring a clear idea or just a vague feeling and we'll help shape it into a website you're proud of. Mince pies optional.">Bring a clear idea or just a vague feeling and we'll help shape it into a website you're proud of. Kettle optional.</p>
                     <div class="cta-actions">
-                        <a class="btn btn-light" href="#contact">Get a quote</a>
+                        <a class="btn btn-light" href="/bookings/">Get a quote</a>
                         <a class="btn btn-outline" href="/pricing/">See pricing</a>
-                        <a class="btn btn-outline" href="/bookings/">Book us</a>
+                        <a class="btn btn-outline" href="/bookings/#templates">Browse portfolio templates</a>
                     </div>
                 </div>
             </div>
@@ -803,7 +751,7 @@
                         <li><a href="/about/">About</a></li>
                         <li><a href="/pricing/">Pricing</a></li>
                         <li><a href="/projects/">Projects</a></li>
-                        <li><a href="/templates/">Templates</a></li>
+                        <li><a href="/bookings/#templates">Templates</a></li>
                         <li><a href="/free-website/">Free Website</a></li>
                         <li><a href="/bookings/">Book Us</a></li>
                     </ul>

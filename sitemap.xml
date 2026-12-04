@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://noteastudio.co.uk/</loc>
-        <lastmod>2026-10-31</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <image:image>
             <image:loc>https://noteastudio.co.uk/images/og-image.png</image:loc>
         </image:image>
@@ -26,11 +26,7 @@
     </url>
     <url>
         <loc>https://noteastudio.co.uk/bookings/</loc>
-        <lastmod>2026-10-31</lastmod>
-    </url>
-    <url>
-        <loc>https://noteastudio.co.uk/templates/</loc>
-        <lastmod>2026-11-07</lastmod>
+        <lastmod>2026-12-04</lastmod>
     </url>
     <url>
         <loc>https://noteastudio.co.uk/about/</loc>
