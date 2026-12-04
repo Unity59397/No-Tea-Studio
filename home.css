@@ -22,78 +22,22 @@
 	--c-pop-2: var(--c-primary);
 }
 
-/* ---- Palette 1: Matcha ---- */
+/* ---- Palette 1: Matcha (whisked green tea with a sakura-pink accent) ---- */
 html[data-palette="matcha"] {
-	--c-bg: #f7f4ec;
-	--c-bg-alt: #ecefe0;
-	--c-surface: #ffffff;
-	--c-ink: #1b2a20;
-	--c-ink-soft: #48584d;
-	--c-primary: #2d6a4f;
+	--c-bg: #f6f4e8;
+	--c-bg-alt: #e8eed6;
+	--c-surface: #fffefa;
+	--c-ink: #1a2616;
+	--c-ink-soft: #4b5a44;
+	--c-primary: #3d6b2c;
 	--c-on-primary: #ffffff;
-	--c-primary-deep: #1f5238;
-	--c-accent: #ff7a45;
-	--c-accent-text: #b43e0e;
-	--c-on-accent: #2b1204;
-	--c-line: #ddd5c0;
-	--c-shadow: rgba(27, 42, 32, 0.14);
-	color-scheme: light;
-}
-
-
-/* ---- Palette 2: Builder's Tea ---- */
-html[data-palette="builders"] {
-	--c-bg: #fbf5ee;
-	--c-bg-alt: #f4e6d3;
-	--c-surface: #ffffff;
-	--c-ink: #2b1d14;
-	--c-ink-soft: #66503f;
-	--c-primary: #a24a17;
-	--c-on-primary: #ffffff;
-	--c-primary-deep: #7d3a12;
-	--c-accent: #f2b134;
-	--c-accent-text: #8a5300;
-	--c-on-accent: #2b1d14;
-	--c-line: #e6d6c1;
-	--c-shadow: rgba(43, 29, 20, 0.14);
-	color-scheme: light;
-}
-
-
-/* ---- Palette 3: Earl Grey ---- */
-html[data-palette="earlgrey"] {
-	--c-bg: #f4f5fb;
-	--c-bg-alt: #e7eaf8;
-	--c-surface: #ffffff;
-	--c-ink: #1c2033;
-	--c-ink-soft: #4d5370;
-	--c-primary: #4a52c4;
-	--c-on-primary: #ffffff;
-	--c-primary-deep: #343b9a;
-	--c-accent: #f59fb5;
-	--c-accent-text: #b4264f;
+	--c-primary-deep: #2c5120;
+	--c-accent: #f4a6b8;
+	--c-accent-text: #a8324f;
 	--c-on-accent: #3a0a1a;
-	--c-line: #d9dcf0;
-	--c-shadow: rgba(28, 32, 51, 0.14);
-	color-scheme: light;
-}
-
-
-/* ---- Palette 6: Signal (space indigo, platinum and red) ---- */
-html[data-palette="signal"] {
-	--c-bg: #edf2f4;
-	--c-bg-alt: #dfe6ea;
-	--c-surface: #ffffff;
-	--c-ink: #2b2d42;
-	--c-ink-soft: #565d75;
-	--c-primary: #d90429;
-	--c-on-primary: #ffffff;
-	--c-primary-deep: #a8021f;
-	--c-accent: #8d99ae;
-	--c-accent-text: #465068;
-	--c-on-accent: #1d1f31;
-	--c-line: #ccd5dc;
-	--c-shadow: rgba(43, 45, 66, 0.16);
+	--c-line: #d9dec4;
+	--c-shadow: rgba(26, 38, 22, 0.14);
+	--matcha-tea: #9cc15a;
 	color-scheme: light;
 }
 
@@ -184,48 +128,22 @@ html[data-theme="dark"]:not([data-palette]) {
 	--c-on-accent: #2a1a00;
 }
 
+/* Matcha in dark mode: deep tea-leaf surfaces, bright matcha and sakura accents */
 html[data-theme="dark"][data-palette="matcha"] {
-	--c-primary: #6fcf97;
-	--c-on-primary: #06210f;
-	--c-primary-deep: #8ee3b0;
-	--c-accent: #ff9366;
-	--c-accent-text: #ffab87;
-	--c-on-accent: #2b1204;
-}
-
-html[data-theme="dark"][data-palette="builders"] {
-	--c-primary: #f0a05a;
-	--c-on-primary: #2a1405;
-	--c-primary-deep: #ffc388;
-	--c-accent: #f2c14e;
-	--c-accent-text: #f6cd6a;
-	--c-on-accent: #2a1d05;
-}
-
-html[data-theme="dark"][data-palette="earlgrey"] {
-	--c-primary: #9aa4ff;
-	--c-on-primary: #0e1236;
-	--c-primary-deep: #bcc3ff;
-	--c-accent: #ff9fbe;
-	--c-accent-text: #ffa9c4;
+	--c-bg: #0f1510;
+	--c-bg-alt: #131b14;
+	--c-surface: #1b261d;
+	--c-ink: #eff5ea;
+	--c-ink-soft: #a9b9a3;
+	--c-line: #2a3a2c;
+	--c-edge: #3a4f3c;
+	--c-primary: #9bd67a;
+	--c-on-primary: #0c1a06;
+	--c-primary-deep: #b9e69f;
+	--c-accent: #f6b3c4;
+	--c-accent-text: #f8c2cf;
 	--c-on-accent: #3a0a1a;
-}
-
-/* Signal in dark mode: space indigo surfaces, red accents */
-html[data-theme="dark"][data-palette="signal"] {
-	--c-bg: #1b1c2b;
-	--c-bg-alt: #20223a;
-	--c-surface: #2b2d42;
-	--c-ink: #edf2f4;
-	--c-ink-soft: #aab3c6;
-	--c-line: #3b3e5a;
-	--c-edge: #4b4f70;
-	--c-primary: #ff4d63;
-	--c-on-primary: #1d0a10;
-	--c-primary-deep: #ff8e9c;
-	--c-accent: #8d99ae;
-	--c-accent-text: #b4bfd2;
-	--c-on-accent: #14162a;
+	--matcha-tea: #8fc456;
 }
 
 /* Halloween in dark mode: purple-black surfaces, pumpkin and violet accents */
@@ -3525,36 +3443,12 @@ html[data-palette="christmas"] .site-footer::before {
 
 /* =====================================================================
    2026 refresh (direction A with touches of B)
-   Hero proof points and real client screenshots, an ink "why us" band,
+   Hero proof points, an ink "why us" band,
    numbered route cards and a bigger closing line. Colours come only from
    the --c-* tokens, so every palette and dark mode keeps working.
    ===================================================================== */
 
 /* ---- Hero ---- */
-.hero-pill {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.55rem;
-	margin-bottom: 1.4rem;
-	padding: 0.4rem 0.95rem 0.4rem 0.75rem;
-	border: 1.5px solid var(--c-line);
-	border-radius: 999px;
-	background: var(--c-surface);
-	color: var(--c-ink-soft);
-	font-size: 0.88rem;
-	font-weight: 500;
-	line-height: 1.3;
-}
-
-.hero-pill-dot {
-	flex: none;
-	width: 0.55rem;
-	height: 0.55rem;
-	border-radius: 50%;
-	background: var(--c-primary);
-	box-shadow: 0 0 0 4px color-mix(in srgb, var(--c-primary) 22%, transparent);
-}
-
 .hero-proof {
 	display: flex;
 	flex-wrap: wrap;
@@ -3580,67 +3474,6 @@ html[data-palette="christmas"] .site-footer::before {
 	background: var(--c-primary);
 	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
-}
-
-/* real client screenshots in place of the drawn browser window */
-.hero-art {
-	min-height: 27rem;
-}
-
-.art-layer--back {
-	position: absolute;
-	top: 2%;
-	left: 0;
-	width: 62%;
-	z-index: 0;
-}
-
-.art-layer:not(.art-layer--back) {
-	z-index: 1;
-	width: 84%;
-	margin: 3.5rem 0 0 auto;
-	justify-self: end;
-}
-
-.art-shot {
-	overflow: hidden;
-	border: 2px solid var(--c-edge);
-	border-radius: 16px;
-	background: var(--c-surface);
-}
-
-.art-shot img {
-	display: block;
-	width: 100%;
-	height: auto;
-}
-
-.art-shot .art-bar {
-	border-bottom: 2px solid var(--c-edge);
-}
-
-.art-shot--main {
-	box-shadow: 10px 10px 0 var(--c-pop-2);
-	transform: rotate(2deg);
-}
-
-.art-shot--back {
-	box-shadow: 7px 7px 0 var(--c-pop);
-	transform: rotate(-4deg);
-	opacity: 0.96;
-}
-
-.hero-art .sticker-a {
-	top: auto;
-	bottom: 30%;
-	right: auto;
-	left: 6%;
-}
-
-.hero-art .sticker-b {
-	left: auto;
-	right: 34%;
-	bottom: 2%;
 }
 
 /* ---- "Why work with us" as an ink band (from direction B) ---- */
@@ -3787,22 +3620,13 @@ html[data-theme="dark"] .section-ink {
 	}
 }
 
-@media (max-width: 880px) {
-	.hero-art {
-		min-height: 20rem;
-	}
-
-	.art-layer:not(.art-layer--back) {
-		margin-top: 2.5rem;
-	}
-}
-
 @media (max-width: 560px) {
 	.section-ink .trust-grid {
 		grid-template-columns: 1fr;
 	}
+}
 
-	.hero-art .sticker-b {
-		display: none;
-	}
+/* Matcha: the mascot's tea turns green and the steam picks up the sakura accent */
+html[data-palette="matcha"] .cup-tea {
+	fill: var(--matcha-tea);
 }
