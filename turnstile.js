@@ -6,7 +6,7 @@
     'use strict';
 
     // Public site key from the Cloudflare Turnstile dashboard (safe to publish).
-    var SITE_KEY = 'REPLACE_WITH_TURNSTILE_SITE_KEY';
+    var SITE_KEY = '0x4AAAAAAGgSQ4iCNkv7jgaF';
 
     var widgets = document.querySelectorAll('.cf-turnstile');
     if (!widgets.length) { return; }
