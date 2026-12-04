@@ -2145,6 +2145,10 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
 	overflow: hidden;
 }
 
+.cf-turnstile:not(:empty) {
+	margin: 0.25rem 0 0.5rem;
+}
+
 .form-status {
 	padding: 0.9rem 1.1rem;
 	border-radius: 12px;
