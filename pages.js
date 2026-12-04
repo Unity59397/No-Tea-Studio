@@ -36,3 +36,35 @@
     targets.forEach(function (target) { if (target) { observer.observe(target); } });
     if (targets[0]) { setActive(targets[0].id); }
 })();
+
+/* Start a project page (/bookings/): switch between "business website" and "personal portfolio".
+   Without JS both panels simply show one after the other. Opens on the portfolio panel when the
+   link was /bookings/#templates or ?type=portfolio (the old /templates/ page redirects here). */
+(function () {
+    'use strict';
+
+    var switcher = document.querySelector('.path-switch');
+    if (!switcher) { return; }
+    var buttons = Array.prototype.slice.call(switcher.querySelectorAll('[data-path]'));
+    var panels = Array.prototype.slice.call(document.querySelectorAll('[data-path-panel]'));
+
+    function show(path) {
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-path') === path)); });
+        panels.forEach(function (p) { p.hidden = p.getAttribute('data-path-panel') !== path; });
+    }
+
+    var params = new URLSearchParams(location.search);
+    var start = params.get('type') === 'portfolio' || location.hash === '#templates' ? 'portfolio' : 'business';
+    switcher.hidden = false;
+    document.documentElement.classList.add('has-path-switch');
+    show(start);
+
+    buttons.forEach(function (b) {
+        b.addEventListener('click', function () { show(b.getAttribute('data-path')); });
+    });
+
+    // "Change" link in the form and any in-page #templates link should open the portfolio panel.
+    window.addEventListener('hashchange', function () {
+        if (location.hash === '#templates') { show('portfolio'); }
+    });
+})();
