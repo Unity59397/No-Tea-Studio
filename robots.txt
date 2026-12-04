@@ -1,4 +1,20 @@
+# No-Tea Studio: search engines and AI assistants are welcome to read this site.
 User-agent: *
+Allow: /
+Disallow: /home/
+
+# AI search and assistant crawlers (listed explicitly so they are never blocked by mistake)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
 Allow: /
 Disallow: /home/
 
