@@ -236,14 +236,29 @@
         document.addEventListener('keydown', function (event) { if (event.key === 'Escape') { close(); } });
         window.addEventListener('resize', place);
 
-        setTimeout(function () {
-            if (closed) { return; }
+        // Never cover the headline: on small screens only ring the two buttons for a moment,
+        // and on larger screens wait until the visitor has scrolled past the first screen.
+        var ring = function (on) {
+            palBtn.classList.toggle('hint-ring', on);
+            themeBtn.classList.toggle('hint-ring', on);
+        };
+        var narrow = window.matchMedia && window.matchMedia('(max-width: 899px)').matches;
+        if (narrow) {
+            nav.removeChild(hint);
+            store(function (s) { s.setItem(KEY, '1'); });
+            setTimeout(function () { ring(true); }, 1600);
+            setTimeout(function () { ring(false); }, 7600);
+            return;
+        }
+        var show = function () {
+            if (closed || window.scrollY < window.innerHeight * 0.6) { return; }
+            window.removeEventListener('scroll', show);
             place();
             hint.classList.add('is-on');
-            palBtn.classList.add('hint-ring');
-            themeBtn.classList.add('hint-ring');
-            timer = setTimeout(close, 16000); // never nag: it fades out on its own too
-        }, 1600);
+            ring(true);
+            timer = setTimeout(close, 12000); // never nag: it fades out on its own too
+        };
+        window.addEventListener('scroll', show, { passive: true });
     })();
 
     /* ---------- Scroll reveal ---------- */
@@ -662,6 +677,16 @@
             var trap = form.elements._gotcha;
             if (trap && trap.value) { showSuccess(); return; }
 
+            // Cloudflare Turnstile: Formspree rejects the message without a valid token.
+            var captcha = window.ntsCaptcha;
+            if (captcha && !captcha.token(form)) {
+                if (status) {
+                    status.textContent = 'Please wait a moment for the security check to finish, then press send again.';
+                    status.hidden = false;
+                }
+                return;
+            }
+
             // Email subject for the inbox: "New project enquiry: <what they typed>"
             var mailSubject = form.elements._subject;
             if (mailSubject && subjectInput && subjectInput.value.trim()) {
@@ -685,6 +710,7 @@
                 }
             }).then(function () {
                 setBusy(false);
+                if (captcha) { captcha.reset(form); }
             });
         });
 

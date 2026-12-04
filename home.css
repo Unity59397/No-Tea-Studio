@@ -22,78 +22,22 @@
 	--c-pop-2: var(--c-primary);
 }
 
-/* ---- Palette 1: Matcha ---- */
+/* ---- Palette 1: Matcha (whisked green tea with a sakura-pink accent) ---- */
 html[data-palette="matcha"] {
-	--c-bg: #f7f4ec;
-	--c-bg-alt: #ecefe0;
-	--c-surface: #ffffff;
-	--c-ink: #1b2a20;
-	--c-ink-soft: #48584d;
-	--c-primary: #2d6a4f;
+	--c-bg: #f6f4e8;
+	--c-bg-alt: #e8eed6;
+	--c-surface: #fffefa;
+	--c-ink: #1a2616;
+	--c-ink-soft: #4b5a44;
+	--c-primary: #3d6b2c;
 	--c-on-primary: #ffffff;
-	--c-primary-deep: #1f5238;
-	--c-accent: #ff7a45;
-	--c-accent-text: #b43e0e;
-	--c-on-accent: #2b1204;
-	--c-line: #ddd5c0;
-	--c-shadow: rgba(27, 42, 32, 0.14);
-	color-scheme: light;
-}
-
-
-/* ---- Palette 2: Builder's Tea ---- */
-html[data-palette="builders"] {
-	--c-bg: #fbf5ee;
-	--c-bg-alt: #f4e6d3;
-	--c-surface: #ffffff;
-	--c-ink: #2b1d14;
-	--c-ink-soft: #66503f;
-	--c-primary: #a24a17;
-	--c-on-primary: #ffffff;
-	--c-primary-deep: #7d3a12;
-	--c-accent: #f2b134;
-	--c-accent-text: #8a5300;
-	--c-on-accent: #2b1d14;
-	--c-line: #e6d6c1;
-	--c-shadow: rgba(43, 29, 20, 0.14);
-	color-scheme: light;
-}
-
-
-/* ---- Palette 3: Earl Grey ---- */
-html[data-palette="earlgrey"] {
-	--c-bg: #f4f5fb;
-	--c-bg-alt: #e7eaf8;
-	--c-surface: #ffffff;
-	--c-ink: #1c2033;
-	--c-ink-soft: #4d5370;
-	--c-primary: #4a52c4;
-	--c-on-primary: #ffffff;
-	--c-primary-deep: #343b9a;
-	--c-accent: #f59fb5;
-	--c-accent-text: #b4264f;
+	--c-primary-deep: #2c5120;
+	--c-accent: #f4a6b8;
+	--c-accent-text: #a8324f;
 	--c-on-accent: #3a0a1a;
-	--c-line: #d9dcf0;
-	--c-shadow: rgba(28, 32, 51, 0.14);
-	color-scheme: light;
-}
-
-
-/* ---- Palette 6: Signal (space indigo, platinum and red) ---- */
-html[data-palette="signal"] {
-	--c-bg: #edf2f4;
-	--c-bg-alt: #dfe6ea;
-	--c-surface: #ffffff;
-	--c-ink: #2b2d42;
-	--c-ink-soft: #565d75;
-	--c-primary: #d90429;
-	--c-on-primary: #ffffff;
-	--c-primary-deep: #a8021f;
-	--c-accent: #8d99ae;
-	--c-accent-text: #465068;
-	--c-on-accent: #1d1f31;
-	--c-line: #ccd5dc;
-	--c-shadow: rgba(43, 45, 66, 0.16);
+	--c-line: #d9dec4;
+	--c-shadow: rgba(26, 38, 22, 0.14);
+	--matcha-tea: #9cc15a;
 	color-scheme: light;
 }
 
@@ -184,48 +128,22 @@ html[data-theme="dark"]:not([data-palette]) {
 	--c-on-accent: #2a1a00;
 }
 
+/* Matcha in dark mode: deep tea-leaf surfaces, bright matcha and sakura accents */
 html[data-theme="dark"][data-palette="matcha"] {
-	--c-primary: #6fcf97;
-	--c-on-primary: #06210f;
-	--c-primary-deep: #8ee3b0;
-	--c-accent: #ff9366;
-	--c-accent-text: #ffab87;
-	--c-on-accent: #2b1204;
-}
-
-html[data-theme="dark"][data-palette="builders"] {
-	--c-primary: #f0a05a;
-	--c-on-primary: #2a1405;
-	--c-primary-deep: #ffc388;
-	--c-accent: #f2c14e;
-	--c-accent-text: #f6cd6a;
-	--c-on-accent: #2a1d05;
-}
-
-html[data-theme="dark"][data-palette="earlgrey"] {
-	--c-primary: #9aa4ff;
-	--c-on-primary: #0e1236;
-	--c-primary-deep: #bcc3ff;
-	--c-accent: #ff9fbe;
-	--c-accent-text: #ffa9c4;
+	--c-bg: #0f1510;
+	--c-bg-alt: #131b14;
+	--c-surface: #1b261d;
+	--c-ink: #eff5ea;
+	--c-ink-soft: #a9b9a3;
+	--c-line: #2a3a2c;
+	--c-edge: #3a4f3c;
+	--c-primary: #9bd67a;
+	--c-on-primary: #0c1a06;
+	--c-primary-deep: #b9e69f;
+	--c-accent: #f6b3c4;
+	--c-accent-text: #f8c2cf;
 	--c-on-accent: #3a0a1a;
-}
-
-/* Signal in dark mode: space indigo surfaces, red accents */
-html[data-theme="dark"][data-palette="signal"] {
-	--c-bg: #1b1c2b;
-	--c-bg-alt: #20223a;
-	--c-surface: #2b2d42;
-	--c-ink: #edf2f4;
-	--c-ink-soft: #aab3c6;
-	--c-line: #3b3e5a;
-	--c-edge: #4b4f70;
-	--c-primary: #ff4d63;
-	--c-on-primary: #1d0a10;
-	--c-primary-deep: #ff8e9c;
-	--c-accent: #8d99ae;
-	--c-accent-text: #b4bfd2;
-	--c-on-accent: #14162a;
+	--matcha-tea: #8fc456;
 }
 
 /* Halloween in dark mode: purple-black surfaces, pumpkin and violet accents */
@@ -2145,6 +2063,10 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
 	overflow: hidden;
 }
 
+.cf-turnstile:not(:empty) {
+	margin: 0.25rem 0 0.5rem;
+}
+
 .form-status {
 	padding: 0.9rem 1.1rem;
 	border-radius: 12px;
@@ -3462,4 +3384,249 @@ html[data-palette="christmas"] .site-footer::before {
 	html[data-palette="christmas"] .page-hero {
 		padding-top: 1.7rem;
 	}
+}
+
+/* =====================================================================
+   Home: "Start your project" route cards (replaces the old home form)
+   Structure-only styles; restyle freely.
+   ===================================================================== */
+
+.path-cards {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.2rem;
+	margin-top: 2rem;
+}
+
+.path-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+	padding: 1.6rem;
+	border: 1.5px solid var(--c-line);
+	border-radius: 20px;
+	background: var(--c-surface);
+	color: var(--c-ink);
+	text-decoration: none;
+	transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.path-card:hover,
+.path-card:focus-visible {
+	border-color: var(--c-primary);
+	transform: translateY(-3px);
+}
+
+.path-card strong { font-size: 1.25rem; }
+.path-card-kicker { font-size: 0.85rem; font-weight: 700; color: var(--c-primary); }
+.path-card-go {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	margin-top: auto;
+	padding-top: 0.6rem;
+	font-weight: 700;
+	color: var(--c-primary);
+}
+.path-card-go svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+.path-direct { margin-top: 1.6rem; }
+
+@media (prefers-reduced-motion: reduce) {
+	.path-card { transition: none; }
+	.path-card:hover, .path-card:focus-visible { transform: none; }
+}
+
+@media (max-width: 860px) {
+	.path-cards { grid-template-columns: 1fr; }
+}
+
+/* =====================================================================
+   2026 refresh (direction A with touches of B)
+   Hero proof points, an ink "why us" band,
+   numbered route cards and a bigger closing line. Colours come only from
+   the --c-* tokens, so every palette and dark mode keeps working.
+   ===================================================================== */
+
+/* ---- Hero ---- */
+.hero-proof {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.4rem;
+	margin: 1.4rem 0 0;
+	padding: 0;
+	list-style: none;
+	color: var(--c-ink-soft);
+	font-size: 0.92rem;
+	font-weight: 500;
+}
+
+.hero-proof li {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+}
+
+.hero-proof li::before {
+	content: '';
+	width: 1rem;
+	height: 1rem;
+	background: var(--c-primary);
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ---- "Why work with us" as an ink band (from direction B) ---- */
+.section-ink {
+	--band-bg: var(--c-ink);
+	--band-fg: var(--c-bg);
+	color: var(--band-fg);
+	background: var(--band-bg);
+}
+
+/* in dark mode the ink colour is light, so use a deep tint of the palette instead */
+html[data-theme="dark"] .section-ink {
+	--band-bg: color-mix(in srgb, var(--c-primary) 16%, #0d0d10);
+	--band-fg: var(--c-ink);
+}
+
+.section-ink .eyebrow {
+	color: var(--c-accent);
+}
+
+.section-ink .section-head p {
+	color: color-mix(in srgb, var(--band-fg) 78%, var(--band-bg));
+}
+
+.section-ink .text-link,
+.section-ink a {
+	color: var(--band-fg);
+}
+
+.section-ink .trust-grid {
+	gap: 0;
+	border-top: 1px solid color-mix(in srgb, var(--band-fg) 22%, transparent);
+}
+
+.section-ink .trust-item {
+	padding: 1.6rem 1.4rem 0 0;
+	border: 0;
+	border-radius: 0;
+	background: none;
+}
+
+.section-ink .trust-item strong {
+	font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+
+.section-ink .trust-item span {
+	color: color-mix(in srgb, var(--band-fg) 72%, var(--band-bg));
+}
+
+.section-ink .icon-tile {
+	color: var(--c-on-accent);
+	background: var(--c-accent);
+	box-shadow: none;
+}
+
+.section-ink .seo-proof {
+	margin-top: 2.4rem;
+	border-color: color-mix(in srgb, var(--band-fg) 35%, transparent);
+	background: color-mix(in srgb, var(--band-fg) 7%, transparent);
+}
+
+.section-ink .seo-proof span {
+	color: color-mix(in srgb, var(--band-fg) 72%, var(--band-bg));
+}
+
+/* ---- Route cards: bold, numbered, first one featured ---- */
+.path-cards {
+	counter-reset: route;
+	gap: 1.3rem;
+}
+
+.path-card {
+	position: relative;
+	counter-increment: route;
+	padding: 1.8rem 1.7rem 1.6rem;
+	border: 2px solid var(--c-edge);
+	border-radius: var(--radius);
+	transition: transform 200ms var(--ease), box-shadow 200ms var(--ease);
+}
+
+.path-card::before {
+	content: '0' counter(route);
+	margin-bottom: 0.4rem;
+	color: var(--c-primary);
+	font-family: var(--font-display);
+	font-size: 2.4rem;
+	font-weight: 700;
+	line-height: 1;
+	letter-spacing: -0.03em;
+}
+
+.path-card strong {
+	font-family: var(--font-display);
+	font-size: 1.4rem;
+	line-height: 1.15;
+}
+
+.path-card > span:not(.path-card-kicker):not(.path-card-go) {
+	color: var(--c-ink-soft);
+}
+
+.path-card:hover,
+.path-card:focus-visible {
+	border-color: var(--c-edge);
+	transform: translateY(-4px);
+	box-shadow: 8px 8px 0 var(--c-pop);
+}
+
+.path-card:first-child {
+	color: var(--c-on-primary);
+	background: var(--c-primary);
+}
+
+.path-card:first-child::before,
+.path-card:first-child .path-card-kicker,
+.path-card:first-child > span:not(.path-card-go) {
+	color: color-mix(in srgb, var(--c-on-primary) 85%, transparent);
+}
+
+.path-card:first-child .path-card-go {
+	color: var(--c-on-primary);
+	text-decoration: underline;
+	text-decoration-color: var(--c-accent);
+	text-decoration-thickness: 3px;
+	text-underline-offset: 5px;
+}
+
+/* ---- Bigger closing line (from direction B) ---- */
+.cta-band h2 {
+	font-size: clamp(2.6rem, 7vw, 5rem);
+	letter-spacing: -0.035em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.path-card:hover,
+	.path-card:focus-visible {
+		transform: none;
+	}
+}
+
+@media (max-width: 1020px) {
+	.section-ink .trust-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 560px) {
+	.section-ink .trust-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Matcha: the mascot's tea turns green and the steam picks up the sakura accent */
+html[data-palette="matcha"] .cup-tea {
+	fill: var(--matcha-tea);
 }

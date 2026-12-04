@@ -1789,3 +1789,64 @@ html[data-theme="dark"] .block-pop h2,
 html[data-theme="dark"] .block-pop p {
 	color: var(--c-ink);
 }
+
+/* =====================================================================
+   Start a project: path switch (/bookings/)
+   Structure-only styles; restyle freely.
+   ===================================================================== */
+
+.path-switch {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.6rem;
+	margin: 1.2rem 0 1.8rem;
+}
+
+.path-switch[hidden] { display: none; }
+
+.path-switch-btn {
+	padding: 0.7rem 1.2rem;
+	border: 1.5px solid var(--c-line);
+	border-radius: 999px;
+	background: var(--c-surface);
+	color: var(--c-ink);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+	transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.path-switch-btn:hover { border-color: var(--c-primary); }
+
+.path-switch-btn[aria-pressed="true"] {
+	border-color: var(--c-primary);
+	background: var(--c-primary);
+	color: #fff;
+}
+
+.path-switch-link {
+	margin-left: auto;
+	color: var(--c-primary);
+	font-weight: 700;
+}
+
+.path-panel + .path-panel { margin-top: 2.5rem; }
+.path-panel[hidden] { display: none; }
+.has-path-switch .path-panel + .path-panel { margin-top: 0; }
+/* With the switch showing, its buttons already name the panel. */
+.has-path-switch .path-panel-title {
+	position: absolute;
+	width: 1px; height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+.path-panel .chips { margin-top: 1rem; }
+
+.booking-grid .next-steps { margin-top: 0; }
+
+@media (max-width: 640px) {
+	.path-switch-link { margin-left: 0; flex-basis: 100%; }
+}

@@ -120,6 +120,16 @@
         var trap = form.elements._gotcha;
         if (trap && trap.value) { showSuccess(); return; }
 
+        // Cloudflare Turnstile: Formspree rejects the message without a valid token.
+        var captcha = window.ntsCaptcha;
+        if (captcha && !captcha.token(form)) {
+            if (status) {
+                status.textContent = 'Please wait a moment for the security check to finish, then press send again.';
+                status.hidden = false;
+            }
+            return;
+        }
+
         setBusy(true);
         if (status) { status.hidden = true; }
 
@@ -137,6 +147,7 @@
             }
         }).then(function () {
             setBusy(false);
+            if (captcha) { captcha.reset(form); }
         });
     });
 })();

@@ -14,7 +14,7 @@
                 var p = localStorage.getItem('palette');
                 // Seasonal palettes: christmas is live. To bring Halloween back next October, add "halloween"
                 // to this list and uncomment its button in the palette picker (search for HALLOWEEN).
-                if (/^(matcha|builders|earlgrey|signal|christmas|hibiscus)$/.test(p || '')) { palette = p; }
+                if (/^(matcha|christmas|hibiscus)$/.test(p || '')) { palette = p; }
             } catch (e) { }
             d.setAttribute('data-theme', theme);
             d.setAttribute('data-palette', palette);
@@ -228,7 +228,7 @@
                     <li><a href="/about/">About</a></li>
                     <li><a href="/pricing/">Pricing</a></li>
                     <li><a href="/projects/" aria-current="page">Projects</a></li>
-                    <li><a href="/templates/">Templates</a></li>
+                    <li><a href="/bookings/#templates">Templates</a></li>
                     <li><a href="/free-website/">Free Website</a></li>
                 </ul>
                 <a class="btn btn-primary btn-sm nav-cta" href="/bookings/">Book Us</a>
@@ -242,10 +242,7 @@
                     <div class="palette-pop" id="palette-pop" role="radiogroup" aria-label="Colour palette" hidden>
                         <p class="palette-title">Pick your brew</p>
                         <button type="button" role="radio" aria-checked="true" data-palette="hibiscus"><span class="swatch" style="--sw1:#c2255c;--sw2:#ffb703"></span>Hibiscus</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="matcha"><span class="swatch" style="--sw1:#2d6a4f;--sw2:#ff7a45"></span>Matcha</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="builders"><span class="swatch" style="--sw1:#a24a17;--sw2:#f2b134"></span>Builder's Tea</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="earlgrey"><span class="swatch" style="--sw1:#4a52c4;--sw2:#f59fb5"></span>Earl Grey</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="signal"><span class="swatch" style="--sw1:#2b2d42;--sw2:#d90429"></span>Signal</button>
+                        <button type="button" role="radio" aria-checked="false" data-palette="matcha"><span class="swatch" style="--sw1:#3d6b2c;--sw2:#f4a6b8"></span>Matcha</button>
                         <button type="button" role="radio" aria-checked="false" data-palette="christmas"><span class="swatch" style="--sw1:#b91c1c;--sw2:#1f7a45"></span>Christmas</button>
                         <!-- HALLOWEEN (hidden until next October): uncomment this button and add "halloween" to the palette list in the head script to bring it back.
                         <button type="button" role="radio" aria-checked="false" data-palette="halloween"><span class="swatch" style="--sw1:#e8590c;--sw2:#5b21b6"></span>Halloween</button>
@@ -448,7 +445,7 @@
                         <li><a href="/about/">About</a></li>
                         <li><a href="/pricing/">Pricing</a></li>
                         <li><a href="/projects/">Projects</a></li>
-                        <li><a href="/templates/">Templates</a></li>
+                        <li><a href="/bookings/#templates">Templates</a></li>
                         <li><a href="/free-website/">Free Website</a></li>
                         <li><a href="/bookings/">Book Us</a></li>
                     </ul>

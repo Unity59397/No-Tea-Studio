@@ -14,7 +14,7 @@
                 var p = localStorage.getItem('palette');
                 // Seasonal palettes: christmas is live. To bring Halloween back next October, add "halloween"
                 // to this list and uncomment its button in the palette picker (search for HALLOWEEN).
-                if (/^(matcha|builders|earlgrey|signal|christmas|hibiscus)$/.test(p || '')) { palette = p; }
+                if (/^(matcha|christmas|hibiscus)$/.test(p || '')) { palette = p; }
             } catch (e) { }
             d.setAttribute('data-theme', theme);
             d.setAttribute('data-palette', palette);
@@ -282,7 +282,7 @@
                     <li><a href="/about/">About</a></li>
                     <li><a href="/pricing/">Pricing</a></li>
                     <li><a href="/projects/">Projects</a></li>
-                    <li><a href="/templates/">Templates</a></li>
+                    <li><a href="/bookings/#templates">Templates</a></li>
                     <li><a href="/free-website/" aria-current="page">Free Website</a></li>
                 </ul>
                 <a class="btn btn-primary btn-sm nav-cta" href="/bookings/">Book Us</a>
@@ -296,10 +296,7 @@
                     <div class="palette-pop" id="palette-pop" role="radiogroup" aria-label="Colour palette" hidden>
                         <p class="palette-title">Pick your brew</p>
                         <button type="button" role="radio" aria-checked="true" data-palette="hibiscus"><span class="swatch" style="--sw1:#c2255c;--sw2:#ffb703"></span>Hibiscus</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="matcha"><span class="swatch" style="--sw1:#2d6a4f;--sw2:#ff7a45"></span>Matcha</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="builders"><span class="swatch" style="--sw1:#a24a17;--sw2:#f2b134"></span>Builder's Tea</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="earlgrey"><span class="swatch" style="--sw1:#4a52c4;--sw2:#f59fb5"></span>Earl Grey</button>
-                        <button type="button" role="radio" aria-checked="false" data-palette="signal"><span class="swatch" style="--sw1:#2b2d42;--sw2:#d90429"></span>Signal</button>
+                        <button type="button" role="radio" aria-checked="false" data-palette="matcha"><span class="swatch" style="--sw1:#3d6b2c;--sw2:#f4a6b8"></span>Matcha</button>
                         <button type="button" role="radio" aria-checked="false" data-palette="christmas"><span class="swatch" style="--sw1:#b91c1c;--sw2:#1f7a45"></span>Christmas</button>
                         <!-- HALLOWEEN (hidden until next October): uncomment this button and add "halloween" to the palette list in the head script to bring it back.
                         <button type="button" role="radio" aria-checked="false" data-palette="halloween"><span class="swatch" style="--sw1:#e8590c;--sw2:#5b21b6"></span>Halloween</button>
@@ -486,6 +483,7 @@
 <div class="field"><label for="a-about">Tell us about your business</label><textarea id="a-about" name="about-the-business" rows="4" placeholder="What you do, who your customers are and how long you have been going." required aria-describedby="a-about-error"></textarea><p class="field-error" id="a-about-error"></p></div>
 <div class="field"><label for="a-why">How would a free website help you grow?</label><textarea id="a-why" name="how-it-would-help" rows="4" placeholder="For example, reaching more local customers, looking more professional, or building your presence online." required aria-describedby="a-why-error"></textarea><p class="field-error" id="a-why-error"></p></div>
 <p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+<div class="cf-turnstile" aria-label="Security check"></div>
 <div class="consent"><div class="consent-row"><input type="checkbox" id="a-eligible" name="confirms-eligibility" required aria-describedby="a-eligible-error"><label for="a-eligible">I run a small business, sole trader operation or community group, and the details above are true.</label></div><p class="field-error" id="a-eligible-error"></p></div>
 <div class="consent"><div class="consent-row"><input type="checkbox" id="a-portfolio" name="agrees-to-portfolio-and-testimonial" required aria-describedby="a-portfolio-error"><label for="a-portfolio">If I am chosen, I am happy for No-Tea Studio to feature the finished website in its portfolio and to ask me for a short testimonial.</label></div><p class="field-error" id="a-portfolio-error"></p></div>
 <div class="consent"><div class="consent-row"><input type="checkbox" id="a-privacy" name="privacy-consent" required aria-describedby="a-privacy-error"><label for="a-privacy">I have read the <a href="/privacy/">Privacy Notice</a>.</label></div><p class="field-error" id="a-privacy-error"></p></div>
@@ -628,7 +626,7 @@
                         <li><a href="/about/">About</a></li>
                         <li><a href="/pricing/">Pricing</a></li>
                         <li><a href="/projects/">Projects</a></li>
-                        <li><a href="/templates/">Templates</a></li>
+                        <li><a href="/bookings/#templates">Templates</a></li>
                         <li><a href="/free-website/">Free Website</a></li>
                         <li><a href="/bookings/">Book Us</a></li>
                     </ul>
@@ -657,6 +655,7 @@
 
     <script src="/theme-toggle.js"></script>
     <script src="/cookie-consent.js"></script>
+    <script src="/turnstile.js"></script>
     <script src="/home.js"></script>
     <script src="/apply.js"></script>
 </body>
