@@ -1,0 +1,6 @@
+/* Small "concept by No-Tea Studio" pill shown on every concept site, so visitors know the business is fictional. */
+.nts-badge{position:fixed;left:14px;bottom:14px;z-index:9999;display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .85rem .5rem .6rem;border-radius:999px;background:#131417;color:#fff6f6;font:600 13px/1.2 "DM Sans",system-ui,sans-serif;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
+.nts-badge:hover,.nts-badge:focus-visible{transform:translateY(-2px)}
+.nts-badge svg{width:22px;height:16px;flex:none}
+.nts-badge small{font-weight:400;opacity:.7}
+@media print{.nts-badge{display:none}}

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fade &amp; Fringe | Barbers, Chapel Allerton (Concept by No-Tea Studio)</title>
+<meta name="description" content="A concept website by No-Tea Studio for a barbershop in Chapel Allerton, Leeds, with online booking.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://noteastudio.co.uk/concepts/fade-and-fringe/">
+<link rel="icon" href="/images/favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/concepts/concept-badge.css">
+<style>
+:root{--ink:#0c0c0c;--coal:#161616;--bone:#efe6d8;--brass:#c9a227;--blood:#9e2a2b;--mute:#a39b8f;--line:#2a2a2a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--bone);line-height:1.6}
+a{color:inherit}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.display{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:.88}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;font-weight:600;text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:.82rem;border:1px solid var(--bone);transition:background .2s,color .2s;cursor:pointer;background:none;color:var(--bone);font-family:inherit}
+.btn:hover{background:var(--bone);color:var(--ink)}
+.btn-brass{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+.btn-brass:hover{background:var(--bone);border-color:var(--bone)}
+.label{text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;color:var(--brass);font-weight:600}
+/* nav */
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.logo{font-family:"Bebas Neue";font-size:1.8rem;text-decoration:none;display:flex;align-items:center;gap:.6rem}
+.logo .pole{width:12px;height:34px;border-radius:6px;background:repeating-linear-gradient(135deg,var(--blood) 0 6px,var(--bone) 6px 12px,#284b7a 12px 18px,var(--bone) 18px 24px);background-size:100% 34px;animation:pole 2s linear infinite}
+@keyframes pole{to{background-position:0 34px}}
+.nav ul{display:flex;gap:2.2rem;list-style:none;padding:0;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem}
+.nav ul a{text-decoration:none;opacity:.75}
+.nav ul a:hover{opacity:1;color:var(--brass)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;padding:4rem 0 3rem;align-items:center;position:relative}
+.hero h1{font-size:clamp(4.4rem,10vw,9.5rem)}
+.hero h1 .serif{font-size:.55em;color:var(--brass);display:inline-block;transform:translateY(-.2em)}
+.hero-side p{color:var(--mute);margin:1rem 0 1.8rem;max-width:32ch}
+.hero-side .ctas{display:flex;gap:.6rem;flex-wrap:wrap}
+.chair{border:1px solid var(--line);aspect-ratio:4/3;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 30%,#2b2620,var(--coal) 70%)}
+.chair svg{position:absolute;inset:0;width:100%;height:100%}
+.chair figcaption{position:absolute;left:1rem;bottom:1rem;font-size:.8rem;color:var(--mute)}
+.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:1rem 0}
+.marquee div{display:inline-block;animation:m 26s linear infinite;font-family:"Bebas Neue";font-size:2.2rem}
+.marquee span{margin:0 1.4rem}
+.marquee .serif{font-family:"Instrument Serif";font-size:2rem;color:var(--brass)}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:6rem 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(3rem,7vw,6rem)}
+/* prices */
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:0 4rem}
+.price{display:flex;align-items:baseline;gap:1rem;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+.price h3{font-family:"Bebas Neue";font-weight:400;font-size:1.9rem;letter-spacing:.02em}
+.price p{color:var(--mute);font-size:.88rem}
+.price .dots{flex:1;border-bottom:1px dotted #444;transform:translateY(-6px)}
+.price b{font-family:"Bebas Neue";font-weight:400;font-size:1.9rem;color:var(--brass)}
+/* barbers */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.barber{border:1px solid var(--line);padding:1.4rem;transition:border-color .2s}
+.barber:hover{border-color:var(--brass)}
+.portrait{aspect-ratio:1;margin-bottom:1.2rem;display:grid;place-items:center;background:var(--coal)}
+.portrait svg{width:70%}
+.barber h3{font-family:"Bebas Neue";font-weight:400;font-size:2.2rem}
+.barber p{color:var(--mute);font-size:.9rem}
+.barber .spec{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.8rem}
+.barber .spec span{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;border:1px solid var(--line);padding:.25rem .55rem}
+/* booking */
+.book{background:var(--bone);color:var(--ink)}
+.book .label{color:var(--blood)}
+.book-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+.book h2{font-size:clamp(3rem,7vw,6rem)}
+.panel{background:#fff;border:1px solid #d8cdbb;padding:2rem}
+.panel h4{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;margin:0 0 .8rem;color:#6d6457}
+.opts{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.opt{border:1px solid #cfc4b2;background:none;padding:.65rem 1rem;font:inherit;font-weight:600;cursor:pointer}
+.opt[aria-pressed=true]{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.opt:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.days .opt{display:flex;flex-direction:column;align-items:center;min-width:64px;line-height:1.2}
+.days .opt small{font-weight:400;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}
+.days .opt b{font-family:"Bebas Neue";font-size:1.7rem;font-weight:400}
+.summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-top:1px solid #e3d9c9;padding-top:1.4rem;flex-wrap:wrap}
+.summary p{font-size:.95rem}
+.summary .btn{border-color:var(--ink);color:var(--ink)}
+.summary .btn:hover{background:var(--ink);color:var(--bone)}
+.confirm{margin-top:1rem;font-weight:600;color:var(--blood);min-height:1.5em}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:.8rem;grid-auto-flow:dense}
+.gallery div{background:var(--coal);border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}
+.gallery div:nth-child(1){grid-row:span 2}
+.gallery div:nth-child(4){grid-column:span 2}
+.gallery span{position:absolute;left:.8rem;bottom:.6rem;font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;color:var(--mute)}
+.gallery svg{width:55%;opacity:.9}
+/* visit */
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;border-top:1px solid var(--line);padding-top:3rem}
+.visit h3{font-family:"Bebas Neue";font-weight:400;font-size:2rem;margin-bottom:.6rem}
+.visit p,.visit li{color:var(--mute)}
+.visit ul{list-style:none;padding:0}
+.visit li{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:.35rem 0}
+footer{padding:2.5rem 0;border-top:1px solid var(--line);font-size:.85rem;color:var(--mute);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:900px){
+ .hero,.book-grid,.prices,.visit{grid-template-columns:1fr}
+ .team{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+ .nav ul{display:none}
+ .chair{max-width:360px}
+}
+@media (prefers-reduced-motion:reduce){.marquee div,.logo .pole{animation:none}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="logo" href="#"><span class="pole" aria-hidden="true"></span>Fade &amp; Fringe</a>
+  <nav aria-label="Main"><ul><li><a href="#prices">Prices</a></li><li><a href="#barbers">Barbers</a></li><li><a href="#work">Work</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+  <a class="btn btn-brass" href="#book">Book a chair</a>
+</header>
+
+<main>
+<section class="wrap hero" style="padding-top:3rem">
+  <div>
+    <p class="label">Barbers · Chapel Allerton, Leeds · Est. 2016</p>
+    <h1 class="display">Sharp cuts<br><span class="serif">&amp; good</span> chat.</h1>
+  </div>
+  <div class="hero-side">
+    <figure class="chair">
+      <svg viewBox="0 0 300 400" aria-hidden="true">
+        <circle cx="150" cy="120" r="70" fill="none" stroke="#c9a227" stroke-width="1.5" opacity=".5"/>
+        <path d="M95 175h110v70H95z" fill="#9e2a2b"/>
+        <path d="M85 170h130v18H85z" fill="#7a1f20"/>
+        <path d="M100 95h100v80H100z" rx="12" fill="#9e2a2b"/>
+        <path d="M70 230h30v12H70zM200 230h30v12h-30z" fill="#c9a227"/>
+        <path d="M150 245v80M110 340h80" stroke="#c9a227" stroke-width="10" stroke-linecap="round"/>
+        <ellipse cx="150" cy="350" rx="70" ry="8" fill="#000" opacity=".5"/>
+        <path d="M120 270l-20 40h100l-20-40" fill="none" stroke="#efe6d8" stroke-width="3" opacity=".5"/>
+      </svg>
+      <figcaption>Chair no. 2 · usually Marcus's</figcaption>
+    </figure>
+    <p>Skin fades, scissor cuts and hot-towel shaves on Harrogate Road. Walk-ins welcome, bookings guaranteed.</p>
+    <div class="ctas"><a class="btn btn-brass" href="#book">Book online</a><a class="btn" href="#prices">Price list</a></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>Skin fades</span><span class="serif">hot towel shaves</span><span>Beard sculpting</span><span class="serif">kids' cuts</span><span>Scissor work</span><span class="serif">open late Thursdays</span>
+  <span>Skin fades</span><span class="serif">hot towel shaves</span><span>Beard sculpting</span><span class="serif">kids' cuts</span><span>Scissor work</span><span class="serif">open late Thursdays</span>
+</div></div>
+
+<section id="prices" class="wrap">
+  <div class="sec-head"><h2 class="display">The menu</h2><p class="label">All cuts include a wash &amp; style</p></div>
+  <div class="prices">
+    <div class="price"><div><h3>Skin fade</h3><p>Zero to blended, finished with scissors</p></div><span class="dots"></span><b>£24</b></div>
+    <div class="price"><div><h3>Classic scissor cut</h3><p>Longer styles, textured crops</p></div><span class="dots"></span><b>£26</b></div>
+    <div class="price"><div><h3>Hot towel shave</h3><p>Straight razor, three towels, balm</p></div><span class="dots"></span><b>£22</b></div>
+    <div class="price"><div><h3>Beard shape-up</h3><p>Line-up, trim and oil</p></div><span class="dots"></span><b>£14</b></div>
+    <div class="price"><div><h3>The works</h3><p>Cut, beard and hot towel, 60 mins</p></div><span class="dots"></span><b>£42</b></div>
+    <div class="price"><div><h3>Under 12s</h3><p>Any cut, lollipop optional</p></div><span class="dots"></span><b>£15</b></div>
+  </div>
+</section>
+
+<section id="barbers" class="wrap" style="padding-top:0">
+  <div class="sec-head"><h2 class="display">The barbers</h2><p class="serif" style="font-size:1.6rem;color:var(--brass)">Pick your person.</p></div>
+  <div class="team">
+    <article class="barber"><div class="portrait"><svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="20" fill="#c9a227"/><path d="M30 34q20-26 40 0" fill="#0c0c0c"/><path d="M18 96q32-50 64 0" fill="#9e2a2b"/></svg></div><h3>Marcus</h3><p>Owner. Fifteen years in. Fades so clean they squeak.</p><div class="spec"><span>Skin fades</span><span>Designs</span></div></article>
+    <article class="barber"><div class="portrait"><svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="20" fill="#c9a227"/><path d="M28 40q2-30 22-28t22 28q-4-12-22-14t-22 14z" fill="#0c0c0c"/><path d="M18 96q32-50 64 0" fill="#284b7a"/></svg></div><h3>Aisha</h3><p>Scissor specialist. Curly and textured hair, all lengths.</p><div class="spec"><span>Curls</span><span>Scissor cuts</span></div></article>
+    <article class="barber"><div class="portrait"><svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="20" fill="#c9a227"/><path d="M34 44q16 26 32 0v8q-16 20-32 0z" fill="#0c0c0c"/><path d="M32 30q18-20 36 0" fill="#0c0c0c"/><path d="M18 96q32-50 64 0" fill="#efe6d8"/></svg></div><h3>Danny</h3><p>The beard guy. Hot towels, straight razors, zero nicks.</p><div class="spec"><span>Shaves</span><span>Beards</span></div></article>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="wrap book-grid">
+    <div>
+      <p class="label">Online booking</p>
+      <h2 class="display" style="margin:.6rem 0 1rem">Grab a chair.</h2>
+      <p style="max-width:34ch;color:#5b5247">Choose your barber, a day and a time. You'll get a text reminder the morning before, and you can move it with one tap.</p>
+    </div>
+    <div class="panel">
+      <h4>1 · Service</h4>
+      <div class="opts" data-group="svc">
+        <button class="opt" aria-pressed="true" data-v="Skin fade" data-p="24">Skin fade</button>
+        <button class="opt" aria-pressed="false" data-v="Scissor cut" data-p="26">Scissor cut</button>
+        <button class="opt" aria-pressed="false" data-v="The works" data-p="42">The works</button>
+        <button class="opt" aria-pressed="false" data-v="Beard shape-up" data-p="14">Beard</button>
+      </div>
+      <h4>2 · Barber</h4>
+      <div class="opts" data-group="who">
+        <button class="opt" aria-pressed="true" data-v="anyone">Anyone</button>
+        <button class="opt" aria-pressed="false" data-v="Marcus">Marcus</button>
+        <button class="opt" aria-pressed="false" data-v="Aisha">Aisha</button>
+        <button class="opt" aria-pressed="false" data-v="Danny">Danny</button>
+      </div>
+      <h4>3 · Day</h4>
+      <div class="opts days" data-group="day" id="days"></div>
+      <h4>4 · Time</h4>
+      <div class="opts" data-group="time" id="times"></div>
+      <div class="summary"><p id="sum"></p><button class="btn" id="confirmBtn" type="button">Confirm booking</button></div>
+      <p class="confirm" id="confirm" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="wrap">
+  <div class="sec-head"><h2 class="display">Fresh off the chair</h2><a class="btn" href="#">@fadeandfringe</a></div>
+  <div class="gallery" aria-label="Recent cuts">
+    <div><svg viewBox="0 0 100 100"><circle cx="50" cy="55" r="30" fill="#2a2a2a"/><path d="M22 50q28-40 56 0" fill="#c9a227"/><path d="M22 50q28-12 56 0" stroke="#0c0c0c" stroke-width="2" fill="none"/></svg><span>Mid fade, textured top</span></div>
+    <div><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="28" fill="#2a2a2a"/><path d="M26 44q24-34 48 0q-6-6-24-6t-24 6z" fill="#efe6d8"/></svg><span>Curly taper</span></div>
+    <div><svg viewBox="0 0 100 100"><circle cx="50" cy="46" r="24" fill="#2a2a2a"/><path d="M30 54q20 30 40 0v10q-20 24-40 0z" fill="#9e2a2b"/></svg><span>Beard sculpt</span></div>
+    <div><svg viewBox="0 0 200 100"><path d="M20 60h160" stroke="#c9a227" stroke-width="2"/><path d="M60 40l20 20-20 20M140 40l-20 20 20 20" stroke="#efe6d8" stroke-width="3" fill="none"/></svg><span>Line design, by request</span></div>
+    <div><svg viewBox="0 0 100 100"><circle cx="50" cy="52" r="26" fill="#2a2a2a"/><path d="M24 46q26-30 52 0" fill="#284b7a"/></svg><span>Crop with fringe</span></div>
+    <div><svg viewBox="0 0 100 100"><rect x="30" y="20" width="40" height="60" rx="6" fill="#2a2a2a"/><path d="M36 30h28M36 40h28M36 50h18" stroke="#c9a227" stroke-width="3"/></svg><span>Kids' cut Saturday</span></div>
+  </div>
+</section>
+
+<section id="visit" class="wrap" style="padding-top:0">
+  <div class="visit">
+    <div><h3>Find us</h3><p>Harrogate Road, Chapel Allerton, Leeds LS7. Free parking on the side street after 6pm.</p></div>
+    <div><h3>Hours</h3><ul><li><span>Mon–Wed</span><span>9 – 6</span></li><li><span>Thursday</span><span>9 – 9</span></li><li><span>Friday</span><span>9 – 7</span></li><li><span>Saturday</span><span>8 – 5</span></li><li><span>Sunday</span><span>Closed</span></li></ul></div>
+    <div><h3>Say hi</h3><p><a href="tel:01134960789">0113 496 0789</a><br>Walk-ins until 30 minutes before close.</p></div>
+  </div>
+</section>
+</main>
+<footer class="wrap"><span>© Fade &amp; Fringe Barbers, Chapel Allerton</span><span>Concept website designed by <a href="/" style="color:var(--brass)">No-Tea Studio</a></span></footer>
+
+<script src="/concepts/concept-badge.js"></script>
+<script>
+const state={svc:'Skin fade',price:24,who:'anyone',day:null,time:null};
+const dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const daysEl=document.getElementById('days'),timesEl=document.getElementById('times');
+let first=true;
+for(let i=0;i<6;i++){const d=new Date();d.setDate(d.getDate()+i);const closed=d.getDay()===0;
+ const b=document.createElement('button');b.className='opt';b.dataset.v=dayNames[d.getDay()]+' '+d.getDate();b.innerHTML=`<small>${i===0?'Today':dayNames[d.getDay()]}</small><b>${d.getDate()}</b>`;b.disabled=closed;
+ if(!closed&&first){b.setAttribute('aria-pressed','true');state.day=b.dataset.v;first=false;}else b.setAttribute('aria-pressed','false');daysEl.appendChild(b);}
+function seed(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h;}
+function renderTimes(){timesEl.innerHTML='';state.time=null;const h=seed(state.day+state.who);
+ ['9:00','10:15','11:30','13:00','14:15','15:30','16:45'].forEach((t,i)=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.dataset.v=t;b.disabled=((h>>i)&3)===0;b.setAttribute('aria-pressed','false');timesEl.appendChild(b);});
+ const f=timesEl.querySelector('.opt:not(:disabled)');if(f){f.setAttribute('aria-pressed','true');state.time=f.dataset.v;}sum();}
+function sum(){document.getElementById('sum').innerHTML=`<b>${state.svc}</b> with ${state.who==='anyone'?'the first free barber':state.who}<br>${state.day||'Pick a day'}${state.time?' at '+state.time:''} · £${state.price}`;}
+document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;g.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const k=g.dataset.group;state[k]=b.dataset.v;if(k==='svc')state.price=b.dataset.p;if(k==='day'||k==='who')renderTimes();else sum();document.getElementById('confirm').textContent='';}));
+document.getElementById('confirmBtn').addEventListener('click',()=>{document.getElementById('confirm').textContent=`Booked! See you ${state.day} at ${state.time}. (Concept demo: nothing is actually booked.)`;});
+renderTimes();
+</script>
+</body>
+</html>

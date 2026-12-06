@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Larder | Café &amp; Bakery, Headingley (Concept by No-Tea Studio)</title>
+<meta name="description" content="A concept website by No-Tea Studio for a neighbourhood café and bakery in Headingley, Leeds.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://noteastudio.co.uk/concepts/morning-larder/">
+<link rel="icon" href="/images/favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/concepts/concept-badge.css">
+<style>
+:root{--cream:#f7efe2;--paper:#fffaf2;--bean:#2b1d14;--crust:#c8553d;--honey:#e9a23b;--sage:#7d8f69;--line:#e6d8c3;--r:22px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--bean);line-height:1.6}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--bean);transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-fill{background:var(--bean);color:var(--cream)}
+.btn-ghost{background:transparent}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--crust)}
+/* nav */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:Fraunces,serif;font-weight:800;font-size:1.35rem;text-decoration:none}
+.logo svg{width:38px}
+.nav ul{display:flex;gap:2rem;list-style:none;padding:0}
+.nav ul a{text-decoration:none;font-weight:500}
+.nav ul a:hover{color:var(--crust)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:3rem 0 5rem}
+.hero h1{font-size:clamp(2.8rem,6vw,5.4rem);font-weight:800}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--crust)}
+.hero p.lead{font-size:1.15rem;max-width:34ch;margin:1.4rem 0 2rem;color:#5b4636}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.open-now{display:inline-flex;align-items:center;gap:.5rem;margin-top:2rem;font-size:.92rem;background:var(--paper);border:1px solid var(--line);padding:.5rem .9rem;border-radius:999px}
+.open-now i{width:9px;height:9px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 4px #7d8f6933}
+.hero-art{position:relative;aspect-ratio:1/1;border-radius:50% 50% var(--r) var(--r);background:radial-gradient(circle at 30% 25%,#f3c98b,var(--honey) 55%,#d08a2a);overflow:hidden}
+.hero-art svg{position:absolute;inset:0;width:100%;height:100%}
+.sticker{position:absolute;right:-8px;top:12%;width:132px;height:132px;border-radius:50%;background:var(--crust);color:var(--paper);display:grid;place-items:center;text-align:center;font-family:Fraunces,serif;font-size:1rem;line-height:1.1;transform:rotate(12deg);box-shadow:0 10px 30px #2b1d1433}
+.sticker b{display:block;font-size:1.9rem}
+/* ticker */
+.ticker{background:var(--bean);color:var(--cream);overflow:hidden;padding:.9rem 0;font-family:Fraunces,serif;font-size:1.3rem;white-space:nowrap}
+.ticker div{display:inline-block;animation:slide 30s linear infinite}
+.ticker span{margin:0 1.5rem}
+.ticker span:nth-child(even){color:var(--honey)}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* bakes */
+section{padding:5.5rem 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.5rem;flex-wrap:wrap}
+.head h2{font-size:clamp(2rem,4vw,3.2rem)}
+.bakes{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.bake{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:1rem;transition:transform .25s}
+.bake:hover{transform:rotate(-1.2deg) translateY(-4px)}
+.bake .pic{aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;margin-bottom:1rem}
+.bake .pic svg{width:62%}
+.bake h3{font-size:1.25rem}
+.bake p{font-size:.9rem;color:#6b5646}
+.bake .price{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;font-weight:600}
+.tag{font-size:.72rem;padding:.2rem .55rem;border-radius:999px;background:#7d8f6922;color:#4f5e3f;font-weight:600}
+/* menu */
+.menu{background:var(--paper);border-block:1px solid var(--line)}
+.menu-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem}
+.tabs{display:flex;gap:.5rem;margin:1.5rem 0;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:600;padding:.55rem 1.1rem;border-radius:999px;border:1.5px solid var(--bean);background:none;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--bean);color:var(--cream)}
+.menu-list{list-style:none;padding:0}
+.menu-list li{display:grid;grid-template-columns:auto 1fr auto;gap:.8rem;align-items:baseline;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.menu-list li b{font-family:Fraunces,serif;font-size:1.2rem;font-weight:600}
+.menu-list li small{grid-column:1/-1;color:#7a6453;margin-top:-.6rem}
+.menu-list li i{border-bottom:2px dotted #cdb89c;transform:translateY(-5px)}
+.menu-list li span{font-weight:600}
+.menu-note{font-family:Fraunces,serif;font-style:italic;font-size:1.6rem;line-height:1.3;color:var(--crust)}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.story-card{background:var(--sage);color:var(--paper);border-radius:var(--r);padding:3rem;position:relative}
+.story-card blockquote{font-family:Fraunces,serif;font-size:1.7rem;line-height:1.25}
+.story-card cite{display:block;margin-top:1.2rem;font-style:normal;opacity:.85}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stats b{display:block;font-family:Fraunces,serif;font-size:2.4rem;color:var(--crust)}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:2rem}
+.hours{width:100%;border-collapse:collapse;margin-top:1rem}
+.hours td{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--crust)}
+.map{border-radius:var(--r);min-height:320px;background:
+ linear-gradient(90deg,transparent 48%,#fff 48%,#fff 52%,transparent 52%),
+ linear-gradient(0deg,transparent 60%,#fff 60%,#fff 63%,transparent 63%),
+ linear-gradient(35deg,transparent 30%,#f2e4cd 30%,#f2e4cd 34%,transparent 34%),#e7dcc6;position:relative}
+.pin{position:absolute;left:47%;top:34%;width:46px;height:46px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--crust);box-shadow:0 8px 18px #2b1d1444}
+.pin::after{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--paper)}
+.map p{position:absolute;left:1rem;bottom:1rem;background:var(--paper);padding:.7rem 1rem;border-radius:12px;font-size:.9rem}
+/* order */
+.order{background:var(--crust);color:var(--paper);border-radius:calc(var(--r)*1.5);padding:3.5rem;display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
+.order h2{font-size:clamp(2rem,4vw,3rem)}
+.order form{display:flex;gap:.6rem;flex-wrap:wrap}
+.order input{flex:1;min-width:200px;padding:.9rem 1.1rem;border-radius:999px;border:0;font:inherit}
+.order .btn{border-color:var(--paper);background:var(--bean);color:var(--paper)}
+.order .msg{flex-basis:100%;font-size:.9rem;min-height:1.4em}
+footer{padding:3rem 0;border-top:1px solid var(--line);margin-top:5rem;font-size:.9rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:900px){
+ .hero,.menu-grid,.story,.visit,.order{grid-template-columns:1fr}
+ .bakes{grid-template-columns:1fr 1fr}
+ .nav ul{display:none}
+ .logo{font-size:1.1rem;white-space:nowrap}
+ .nav .btn{padding:.7rem 1rem}
+ .hero-art{max-width:460px}
+ .order{padding:2rem}
+}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="logo" href="#">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#c8553d"/><path d="M11 22c0-6 4-10 9-10s9 4 9 10c0 3-2 5-9 5s-9-2-9-5z" fill="#f7efe2"/><path d="M15 17c2 2 2 6 0 8M20 15c2 3 2 8 0 11M25 17c-2 2-2 6 0 8" stroke="#c8553d" stroke-width="1.6" fill="none"/></svg>
+    Morning Larder
+  </a>
+  <nav aria-label="Main"><ul><li><a href="#bakes">Today's bakes</a></li><li><a href="#menu">Menu</a></li><li><a href="#story">Our story</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+  <a class="btn btn-fill" href="#order">Order ahead</a>
+</header>
+
+<main>
+<section class="wrap hero" style="padding-top:2rem">
+  <div>
+    <p class="eyebrow">Café &amp; bakery · Headingley, Leeds</p>
+    <h1>Bread that's worth <em>getting up</em> for.</h1>
+    <p class="lead">Slow-proved sourdough, flaky pastries and properly good coffee, baked on Otley Road every morning from 5am.</p>
+    <div class="hero-cta"><a class="btn btn-fill" href="#order">Order for collection</a><a class="btn btn-ghost" href="#menu">See the menu</a></div>
+    <p class="open-now"><i></i> <span id="openText">Open today 7:30am to 4pm</span></p>
+  </div>
+  <div style="position:relative">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <ellipse cx="200" cy="330" rx="150" ry="26" fill="#2b1d14" opacity=".15"/>
+        <ellipse cx="200" cy="310" rx="160" ry="30" fill="#fffaf2"/>
+        <path d="M70 250c10-70 70-110 140-105s120 50 120 105c0 30-40 55-130 55S65 290 70 250z" fill="#b7652f"/>
+        <path d="M80 245c15-55 65-88 125-85s105 40 112 85" fill="none" stroke="#e7a65b" stroke-width="10" stroke-linecap="round"/>
+        <path d="M130 175l30 90M190 160l15 110M250 168l-10 100" stroke="#8a4a20" stroke-width="7" stroke-linecap="round"/>
+        <g transform="translate(250 70)"><rect x="0" y="40" width="90" height="80" rx="14" fill="#fffaf2"/><path d="M90 60c25 0 25 40 0 40" stroke="#fffaf2" stroke-width="10" fill="none"/><ellipse cx="45" cy="42" rx="45" ry="9" fill="#6b3f22"/><path d="M28 25c-6-10 6-15 0-25M48 25c-6-10 6-15 0-25M68 25c-6-10 6-15 0-25" stroke="#fffaf2" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/></g>
+        <circle cx="70" cy="90" r="6" fill="#fffaf2" opacity=".6"/><circle cx="110" cy="60" r="4" fill="#fffaf2" opacity=".6"/>
+      </svg>
+    </div>
+    <div class="sticker"><span><b>5am</b>fresh out<br>the oven</span></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>Sourdough</span><span>Cardamom buns</span><span>Flat whites</span><span>Seeded rye</span><span>Brown butter cookies</span><span>Yorkshire rhubarb tarts</span>
+  <span>Sourdough</span><span>Cardamom buns</span><span>Flat whites</span><span>Seeded rye</span><span>Brown butter cookies</span><span>Yorkshire rhubarb tarts</span>
+</div></div>
+
+<section id="bakes" class="wrap">
+  <div class="head"><div><p class="eyebrow">On the counter</p><h2>Today's bakes</h2></div><p style="max-width:38ch">Once they're gone, they're gone. Reserve yours before 10am and we'll keep it by the till.</p></div>
+  <div class="bakes">
+    <article class="bake"><div class="pic" style="background:#f3dcc0"><svg viewBox="0 0 100 70"><ellipse cx="50" cy="42" rx="44" ry="24" fill="#b7652f"/><path d="M20 35q30-25 60 0" stroke="#e7a65b" stroke-width="5" fill="none"/></svg></div><h3>Country sourdough</h3><p>48-hour ferment, Yorkshire flour.</p><div class="price"><span>£5.20</span><span class="tag">Vegan</span></div></article>
+    <article class="bake"><div class="pic" style="background:#f1e3c6"><svg viewBox="0 0 100 70"><path d="M10 45q40-50 80 0q-40 18-80 0z" fill="#d9903f"/><path d="M30 30l5 22M50 22v28M70 30l-5 22" stroke="#9c5a22" stroke-width="4"/></svg></div><h3>Butter croissant</h3><p>Laminated over three days.</p><div class="price"><span>£3.10</span><span class="tag">Bestseller</span></div></article>
+    <article class="bake"><div class="pic" style="background:#e9e2cd"><svg viewBox="0 0 100 70"><circle cx="50" cy="38" r="28" fill="#c78a4a"/><path d="M50 38m-16 0a16 16 0 1 0 32 0a10 10 0 1 0-20 0a5 5 0 1 0 10 0" stroke="#8a4a20" stroke-width="3" fill="none"/></svg></div><h3>Cardamom bun</h3><p>Knotted, glazed, a little sticky.</p><div class="price"><span>£3.40</span><span class="tag">Swedish-ish</span></div></article>
+    <article class="bake"><div class="pic" style="background:#f2d6cf"><svg viewBox="0 0 100 70"><ellipse cx="50" cy="45" rx="40" ry="16" fill="#e2b676"/><ellipse cx="50" cy="40" rx="32" ry="11" fill="#d4567a"/><path d="M28 40h44M34 34h32M34 46h32" stroke="#f2a0b4" stroke-width="3"/></svg></div><h3>Rhubarb tart</h3><p>Forced rhubarb from the Triangle.</p><div class="price"><span>£4.00</span><span class="tag">Seasonal</span></div></article>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap menu-grid">
+    <div>
+      <p class="eyebrow">Eat in or take away</p>
+      <h2 style="font-size:clamp(2rem,4vw,3.2rem)">The menu</h2>
+      <p style="margin:1rem 0 2rem;color:#6b5646">Everything is made in our kitchen, using bread from our own ovens and veg from Leeds Kirkgate Market.</p>
+      <p class="menu-note">"Best sausage sandwich north of the Aire." — basically everyone in LS6</p>
+    </div>
+    <div>
+      <div class="tabs" role="tablist" aria-label="Menu sections">
+        <button role="tab" aria-selected="true" data-tab="breakfast">Breakfast</button>
+        <button role="tab" aria-selected="false" data-tab="lunch">Lunch</button>
+        <button role="tab" aria-selected="false" data-tab="drinks">Drinks</button>
+      </div>
+      <ul class="menu-list" id="menuList" role="tabpanel"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="wrap story">
+  <div class="story-card">
+    <blockquote>"We started with one oven and a stubborn sourdough starter called Kevin. Kevin is still here."</blockquote>
+    <cite>Ella &amp; Sam, founders</cite>
+  </div>
+  <div>
+    <p class="eyebrow">Our story</p>
+    <h2 style="font-size:clamp(2rem,4vw,3rem);margin:.5rem 0 1rem">A neighbourhood bakery, the old-fashioned way.</h2>
+    <p>We bake small batches all day so the counter is never stale. Leftovers go to a local food bank every evening, and our coffee is roasted 3 miles away.</p>
+    <div class="stats"><div><b>5am</b>first bake</div><div><b>3mi</b>to our roaster</div><div><b>0</b>wasted loaves</div></div>
+  </div>
+</section>
+
+<section id="visit" class="wrap">
+  <div class="head"><div><p class="eyebrow">Come and say hello</p><h2>Visit us</h2></div></div>
+  <div class="visit">
+    <div class="card">
+      <h3 style="font-size:1.5rem">Opening hours</h3>
+      <table class="hours" id="hours">
+        <tr><td>Monday</td><td>Closed (we're baking)</td></tr>
+        <tr><td>Tuesday</td><td>7:30am – 4pm</td></tr>
+        <tr><td>Wednesday</td><td>7:30am – 4pm</td></tr>
+        <tr><td>Thursday</td><td>7:30am – 4pm</td></tr>
+        <tr><td>Friday</td><td>7:30am – 5pm</td></tr>
+        <tr><td>Saturday</td><td>8am – 5pm</td></tr>
+        <tr><td>Sunday</td><td>9am – 3pm</td></tr>
+      </table>
+      <p style="margin-top:1.2rem">Otley Road, Headingley, Leeds LS6<br>Call <a href="tel:01134960123">0113 496 0123</a></p>
+    </div>
+    <div class="map" role="img" aria-label="Illustrated map of Headingley"><span class="pin"></span><p><b>Morning Larder</b><br>2 minutes from Headingley station</p></div>
+  </div>
+</section>
+
+<section id="order" class="wrap" style="padding-bottom:0">
+  <div class="order">
+    <div><p class="eyebrow" style="color:#ffd9a8">Skip the queue</p><h2>Reserve tomorrow's loaf tonight.</h2></div>
+    <form id="orderForm">
+      <label class="visually-hidden" for="email" style="position:absolute;left:-9999px">Email</label>
+      <input id="email" type="email" placeholder="Your email" required>
+      <button class="btn" type="submit">Reserve</button>
+      <p class="msg" role="status" id="orderMsg"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><span>© Morning Larder. Baked in Headingley.</span><span>Concept website designed by <a href="/">No-Tea Studio</a></span></footer>
+
+<script src="/concepts/concept-badge.js"></script>
+<script>
+const menus={
+ breakfast:[["Sausage sourdough sandwich","Local pork, brown sauce, toasted country loaf","£7.50"],["Shakshuka","Baked eggs, peppers, whipped feta, sourdough","£9.80"],["Granola bowl","House granola, yoghurt, poached rhubarb","£6.20"],["Toast &amp; jam","Two thick slices, salted butter, seasonal jam","£4.00"]],
+ lunch:[["Ham hock &amp; piccalilli","On seeded rye with pea shoots","£8.90"],["Soup of the day","With a hunk of sourdough","£6.50"],["Halloumi focaccia","Roast peppers, rocket, chilli honey","£8.40"],["Cheese toastie","Three cheeses, onion chutney","£7.20"]],
+ drinks:[["Flat white","Seasonal espresso from a Leeds roaster","£3.30"],["Hot chocolate","Proper melted chocolate, oat milk on request","£3.80"],["Yorkshire tea","A pot for one, naturally","£2.60"],["Iced latte","Any milk, no charge for oat","£3.60"]]
+};
+const list=document.getElementById('menuList');
+function show(k){list.innerHTML=menus[k].map(m=>`<li><b>${m[0]}</b><i></i><span>${m[2]}</span><small>${m[1]}</small></li>`).join('');}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));show(b.dataset.tab);}));
+show('breakfast');
+const day=(new Date().getDay()+6)%7;const row=document.querySelectorAll('#hours tr')[day];row.classList.add('today');
+document.getElementById('openText').textContent=day===0?'Closed today, back tomorrow at 7:30am':'Open today '+row.cells[1].textContent.replace(' – ',' to ');
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('orderMsg').textContent='Lovely! (This is a concept site, so no loaf is reserved, but a real one would email you a confirmation.)';});
+</script>
+</body>
+</html>

@@ -22,7 +22,19 @@
     </url>
     <url>
         <loc>https://noteastudio.co.uk/projects/</loc>
-        <lastmod>2026-10-31</lastmod>
+        <lastmod>2026-12-06</lastmod>
+        <image:image>
+            <image:loc>https://noteastudio.co.uk/images/morning-larder-1100.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://noteastudio.co.uk/images/stonecroft-plumbing-1100.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://noteastudio.co.uk/images/fade-and-fringe-1100.webp</image:loc>
+        </image:image>
+        <image:image>
+            <image:loc>https://noteastudio.co.uk/images/forge-strength-1100.webp</image:loc>
+        </image:image>
     </url>
     <url>
         <loc>https://noteastudio.co.uk/free-website/</loc>
