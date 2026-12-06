@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stonecroft Plumbing &amp; Heating | Horsforth &amp; North Leeds (Concept by No-Tea Studio)</title>
+<meta name="description" content="A concept website by No-Tea Studio for a plumbing and heating company in Horsforth, Leeds.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://noteastudio.co.uk/concepts/stonecroft-plumbing/">
+<link rel="icon" href="/images/favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap">
+<link rel="stylesheet" href="/concepts/concept-badge.css">
+<style>
+:root{--navy:#0f2742;--navy2:#173a5e;--sun:#ffc727;--ink:#0b1622;--mist:#eef3f8;--line:#d7e1ec;--ok:#1f9d55}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.4rem;border-radius:10px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-sun{background:var(--sun);color:var(--navy);box-shadow:0 6px 0 #d9a400}
+.btn-sun:active{transform:translateY(3px);box-shadow:0 2px 0 #d9a400}
+.btn-line{border:2px solid #ffffff55;color:#fff}
+.btn svg{width:18px;height:18px}
+.topbar{background:var(--sun);color:var(--navy);font-weight:700;font-size:.9rem}
+.topbar .wrap{display:flex;justify-content:space-between;padding:.55rem 0;gap:1rem;flex-wrap:wrap}
+.topbar .live{display:inline-flex;align-items:center;gap:.45rem}
+.topbar .live i{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px #1f9d5533}}
+header.nav{background:var(--navy);color:#fff}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:900;font-size:1.2rem;line-height:1}
+.logo small{display:block;font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-top:.25rem}
+.logo svg{width:42px}
+header.nav ul{display:flex;gap:1.8rem;list-style:none;padding:0}
+header.nav ul a{text-decoration:none;font-weight:600;opacity:.85}
+header.nav ul a:hover{opacity:1;color:var(--sun)}
+.hero{background:radial-gradient(1000px 500px at 85% 10%,#1d4c7a,transparent 60%),var(--navy);color:#fff;padding:4rem 0 6rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-120px;width:420px;height:420px;border:60px solid #ffc72714;border-radius:50%}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:center;position:relative;z-index:1}
+.pill{display:inline-flex;gap:.4rem;align-items:center;background:#ffffff14;border:1px solid #ffffff22;padding:.4rem .8rem;border-radius:999px;font-size:.85rem;font-weight:600}
+.hero h1{font-size:clamp(2.6rem,5.4vw,4.6rem);font-weight:900;margin:1.2rem 0}
+.hero h1 span{color:var(--sun)}
+.hero p.lead{font-size:1.15rem;opacity:.85;max-width:44ch}
+.hero .ctas{display:flex;gap:.8rem;margin:2rem 0;flex-wrap:wrap}
+.trust{display:flex;gap:2rem;flex-wrap:wrap;font-size:.9rem}
+.trust b{display:block;font-size:1.6rem;color:var(--sun)}
+.stars{color:var(--sun);letter-spacing:2px}
+/* quote */
+.quote{background:#fff;color:var(--ink);border-radius:18px;padding:1.8rem;box-shadow:0 30px 60px #0008}
+.quote h2{font-size:1.5rem}
+.quote p.sub{color:#51606f;font-size:.92rem;margin:.3rem 0 1.2rem}
+.steps{display:flex;gap:.4rem;margin-bottom:1.2rem}
+.steps i{flex:1;height:5px;border-radius:5px;background:var(--line)}
+.steps i.on{background:var(--sun)}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.choice{border:2px solid var(--line);border-radius:12px;padding:.9rem;text-align:left;background:#fff;font:inherit;font-weight:700;cursor:pointer;display:flex;flex-direction:column;gap:.3rem}
+.choice span{font-weight:400;font-size:.8rem;color:#51606f}
+.choice:hover,.choice.sel{border-color:var(--navy);background:var(--mist)}
+.field{display:grid;gap:.35rem;margin-bottom:.8rem;font-weight:600;font-size:.9rem}
+.field input{padding:.8rem .9rem;border:2px solid var(--line);border-radius:10px;font:inherit}
+.field input:focus{outline:none;border-color:var(--navy)}
+.qstep[hidden]{display:none}
+.done{text-align:center;padding:1.5rem 0}
+.done svg{width:64px;margin:0 auto 1rem}
+/* services */
+section{padding:5.5rem 0}
+.head{max-width:640px;margin-bottom:2.8rem}
+.kicker{font-weight:800;color:#c99300;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem}
+.head h2{font-size:clamp(2rem,4vw,3rem);margin-top:.5rem}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.svc{border:1px solid var(--line);border-radius:16px;padding:1.8rem;position:relative;transition:border-color .2s,transform .2s;background:#fff}
+.svc:hover{border-color:var(--navy);transform:translateY(-4px)}
+.svc .ic{width:54px;height:54px;border-radius:14px;background:var(--mist);display:grid;place-items:center;margin-bottom:1.1rem}
+.svc .ic svg{width:28px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:1.3rem}
+.svc p{color:#51606f;margin:.5rem 0 1rem}
+.svc .from{font-weight:800}
+.svc .from small{font-weight:500;color:#51606f}
+/* how */
+.how{background:var(--mist)}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;counter-reset:s}
+.how-grid div{counter-increment:s;padding-top:4rem;position:relative}
+.how-grid div::before{content:counter(s,decimal-leading-zero);position:absolute;top:0;font-size:3rem;font-weight:900;color:var(--navy);opacity:.15}
+.how-grid h3{font-size:1.3rem;margin-bottom:.4rem}
+/* areas */
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.chips span{padding:.5rem .9rem;border-radius:999px;background:var(--mist);font-weight:600;font-size:.92rem}
+.check{display:flex;gap:.5rem;margin-top:1.5rem}
+.check input{flex:1;padding:.9rem;border:2px solid var(--line);border-radius:10px;font:inherit;text-transform:uppercase}
+.check-out{margin-top:.7rem;font-weight:700;min-height:1.5em}
+.radar{aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#0f274210 0 1px,transparent 1px 48px),radial-gradient(circle,#ffc72733,transparent 70%);position:relative;border:2px solid var(--line)}
+.radar b{position:absolute;font-size:.85rem;background:#fff;padding:.3rem .6rem;border-radius:8px;box-shadow:0 4px 12px #0f274222;white-space:nowrap}
+.radar .home{left:50%;top:50%;transform:translate(-50%,-50%);background:var(--navy);color:var(--sun)}
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.rev{background:var(--navy);color:#fff;border-radius:16px;padding:1.8rem}
+.rev p{margin:.8rem 0 1.2rem;opacity:.9}
+.rev footer{font-size:.88rem;opacity:.7}
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:1.2rem 0}
+.faq summary{font-weight:800;font-size:1.1rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary::after{content:"+";font-size:1.5rem;line-height:1;color:#c99300}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:.7rem;color:#51606f;max-width:70ch}
+.cta{background:var(--sun);border-radius:22px;padding:3rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta h2{font-size:clamp(1.8rem,3.5vw,2.6rem);color:var(--navy)}
+.cta .btn{background:var(--navy);color:#fff}
+footer.site{background:var(--ink);color:#fff9;padding:2.5rem 0;margin-top:5rem;font-size:.9rem}
+footer.site .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:900px){
+ .hero .wrap,.areas{grid-template-columns:1fr}
+ .services,.reviews,.how-grid{grid-template-columns:1fr}
+ header.nav ul{display:none}
+ .radar{max-width:380px}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span class="live"><i></i> 2 engineers free today in North Leeds</span><span>24/7 emergencies: <a href="tel:01134960456">0113 496 0456</a></span></div></div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#ffc727"/><path d="M24 9c6 8 11 14 11 20a11 11 0 0 1-22 0c0-6 5-12 11-20z" fill="#0f2742"/><path d="M19 30a5 5 0 0 0 5 5" stroke="#ffc727" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span>Stonecroft<small>Plumbing &amp; Heating</small></span></a>
+  <nav aria-label="Main"><ul><li><a href="#services">Services</a></li><li><a href="#how">How it works</a></li><li><a href="#areas">Areas</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+  <a class="btn btn-sun" href="#quote">Get a price</a>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill">⚡ Same-day callouts across Horsforth &amp; North Leeds</span>
+      <h1>Boiler broken? <span>We'll be there today.</span></h1>
+      <p class="lead">Fixed-price repairs, new boiler installs and annual services from a family-run team that turns up when we say we will.</p>
+      <div class="ctas">
+        <a class="btn btn-sun" href="#quote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Get an instant price</a>
+        <a class="btn btn-line" href="tel:01134960456">Call 0113 496 0456</a>
+      </div>
+      <div class="trust">
+        <div><b>4.9<span class="stars" style="font-size:1rem"> ★★★★★</span></b>from 380+ local reviews</div>
+        <div><b>18 yrs</b>keeping Leeds warm</div>
+        <div><b>£0</b>callout fee, ever</div>
+      </div>
+    </div>
+    <div class="quote" id="quote">
+      <h2>Get a fixed price in 30 seconds</h2>
+      <p class="sub">No hidden extras. No "we'll see when we get there".</p>
+      <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <div class="qstep" data-step="1">
+        <div class="choices">
+          <button class="choice" type="button" data-job="Boiler repair" data-price="£95">Boiler repair<span>No heat or hot water</span></button>
+          <button class="choice" type="button" data-job="Boiler service" data-price="£79">Annual service<span>Keep your warranty valid</span></button>
+          <button class="choice" type="button" data-job="New boiler" data-price="£1,895">New boiler<span>Fitted in a day</span></button>
+          <button class="choice" type="button" data-job="Leak or blockage" data-price="£85">Leak or blockage<span>Taps, pipes, toilets</span></button>
+        </div>
+      </div>
+      <div class="qstep" data-step="2" hidden>
+        <p style="font-weight:800;margin-bottom:.8rem" id="jobLine"></p>
+        <label class="field">Postcode<input id="pc" placeholder="LS18" autocomplete="postal-code"></label>
+        <label class="field">Phone number<input type="tel" placeholder="07700 900123" autocomplete="tel"></label>
+        <button class="btn btn-sun" style="width:100%;justify-content:center" type="button" id="toStep3">Show my price</button>
+      </div>
+      <div class="qstep done" data-step="3" hidden>
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#1f9d55"/><path d="M19 33l9 9 17-19" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+        <p style="color:#51606f">Your fixed price</p>
+        <p style="font-size:3rem;font-weight:900;color:var(--navy)" id="price"></p>
+        <p style="color:#51606f;font-size:.9rem">Concept demo: a real site would text you a booking slot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="wrap">
+  <div class="head"><p class="kicker">What we do</p><h2>Everything warm water, sorted.</h2></div>
+  <div class="services">
+    <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M12 14a2 2 0 1 0 0-.01"/></svg></div><h3>Boiler repairs</h3><p>Diagnosed and fixed on the first visit in 9 out of 10 jobs. We carry the common parts in the van.</p><p class="from">from £95 <small>fixed</small></p></article>
+    <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/><circle cx="12" cy="12" r="3"/></svg></div><h3>New boilers</h3><p>A-rated combi boilers fitted in one day, with up to 10 years' manufacturer warranty.</p><p class="from">from £1,895 <small>fitted</small></p></article>
+    <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Servicing</h3><p>Annual checks that keep your boiler safe, efficient and your warranty valid. Text reminder included.</p><p class="from">£79 <small>fixed</small></p></article>
+    <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2c4 5 7 9 7 13a7 7 0 0 1-14 0c0-4 3-8 7-13z"/></svg></div><h3>Leaks &amp; blockages</h3><p>From dripping taps to a burst pipe at 2am. We'll stop the water first and talk money second.</p><p class="from">from £85 <small>fixed</small></p></article>
+    <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 12v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6M7 12V6a2 2 0 0 1 4 0"/></svg></div><h3>Bathrooms</h3><p>Full bathroom fits, showers and wet rooms, designed with you and finished without the mess.</p><p class="from">Free home survey</p></article>
+    <article class="svc"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="10" rx="1"/><path d="M7 8v10M11 8v10M15 8v10M19 8v10"/></svg></div><h3>Radiators &amp; power flush</h3><p>Cold spots gone, bills down. New rads, smart valves and system flushes.</p><p class="from">from £320</p></article>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="head"><p class="kicker">How it works</p><h2>Booked in minutes. Fixed in hours.</h2></div>
+    <div class="how-grid">
+      <div><h3>Tell us what's up</h3><p>Pick the job above or call us. You'll get a fixed price before anyone sets foot in your home.</p></div>
+      <div><h3>Track your engineer</h3><p>We text you their name, photo and a live arrival time, so you're not waiting in all day.</p></div>
+      <div><h3>Pay when it's fixed</h3><p>Card, bank transfer or spread the cost over 12 months interest-free on new boilers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" class="wrap areas">
+  <div>
+    <p class="kicker">Where we work</p>
+    <h2 style="font-size:clamp(2rem,4vw,3rem);margin-top:.5rem">Local to North &amp; West Leeds.</h2>
+    <p style="color:#51606f;margin-top:1rem">Our vans are based in Horsforth, so most callouts are under 40 minutes away.</p>
+    <div class="chips"><span>Horsforth</span><span>Headingley</span><span>Kirkstall</span><span>Rawdon</span><span>Yeadon</span><span>Guiseley</span><span>Adel</span><span>Cookridge</span><span>Pudsey</span><span>Otley</span></div>
+    <form class="check" id="checkForm"><input id="checkPc" placeholder="Enter your postcode, e.g. LS16" aria-label="Postcode"><button class="btn btn-sun" type="submit">Check</button></form>
+    <p class="check-out" id="checkOut" role="status"></p>
+  </div>
+  <div class="radar" aria-hidden="true">
+    <b class="home">Horsforth HQ</b>
+    <b style="left:18%;top:22%">Guiseley · 15 min</b>
+    <b style="left:62%;top:16%">Otley · 20 min</b>
+    <b style="left:66%;top:62%">Headingley · 15 min</b>
+    <b style="left:10%;top:66%">Pudsey · 25 min</b>
+    <b style="left:40%;top:82%">Kirkstall · 10 min</b>
+  </div>
+</section>
+
+<section id="reviews" class="wrap">
+  <div class="head"><p class="kicker">Reviews</p><h2>Neighbours who'd have us back.</h2></div>
+  <div class="reviews">
+    <blockquote class="rev"><span class="stars">★★★★★</span><p>"Boiler died on Christmas Eve. Engineer was here in an hour and we had heating by teatime. Lifesavers."</p><footer>Priya, Rawdon</footer></blockquote>
+    <blockquote class="rev"><span class="stars">★★★★★</span><p>"Price they quoted online was the price I paid. Tidy, polite and explained everything."</p><footer>Graham, Horsforth</footer></blockquote>
+    <blockquote class="rev"><span class="stars">★★★★★</span><p>"New combi fitted in a day. Bills are noticeably lower already. Would recommend to anyone."</p><footer>Laura &amp; Tom, Adel</footer></blockquote>
+  </div>
+</section>
+
+<section id="faq" class="wrap faq" style="padding-top:0">
+  <div class="head"><p class="kicker">FAQ</p><h2>Good questions.</h2></div>
+  <details open><summary>Do you charge a callout fee?</summary><p>Never. You pay the fixed price for the job, and that's it. If we can't fix it, you don't pay.</p></details>
+  <details><summary>Are your engineers qualified for gas work?</summary><p>Yes. Every engineer who works on gas appliances is registered and carries ID you can check on the doorstep.</p></details>
+  <details><summary>Can I spread the cost of a new boiler?</summary><p>Yes, 12 months interest-free or up to 5 years at a low rate, subject to status.</p></details>
+  <details><summary>Do you cover weekends?</summary><p>Emergency callouts run 24/7, 365 days a year. Planned work runs Monday to Saturday.</p></details>
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <div class="cta"><h2>Cold house? Let's fix that today.</h2><a class="btn" href="tel:01134960456">Call 0113 496 0456</a></div>
+</section>
+</main>
+<footer class="site"><div class="wrap"><span>© Stonecroft Plumbing &amp; Heating, Horsforth, Leeds LS18</span><span>Concept website designed by <a href="/" style="color:#ffc727">No-Tea Studio</a></span></div></footer>
+
+<script src="/concepts/concept-badge.js"></script>
+<script>
+let job,price;
+const steps=[...document.querySelectorAll('.qstep')],bars=[...document.querySelectorAll('.steps i')];
+function go(n){steps.forEach(s=>s.hidden=s.dataset.step!=n);bars.forEach((b,i)=>b.classList.toggle('on',i<n));}
+document.querySelectorAll('.choice').forEach(c=>c.addEventListener('click',()=>{job=c.dataset.job;price=c.dataset.price;document.getElementById('jobLine').textContent='Job: '+job;go(2);}));
+document.getElementById('toStep3').addEventListener('click',()=>{document.getElementById('price').textContent=price;go(3);});
+const covered=['LS16','LS17','LS18','LS19','LS20','LS21','LS4','LS5','LS6','LS13','LS28'];
+document.getElementById('checkForm').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('checkPc').value.trim().toUpperCase().split(' ')[0];const o=document.getElementById('checkOut');
+ if(!v){o.textContent='';return;}
+ o.textContent=covered.includes(v)?'✅ Yes! We cover '+v+'. Next free slot: today.':'We may still reach '+v+'. Give us a call to check.';o.style.color=covered.includes(v)?'#1f9d55':'#0f2742';});
+</script>
+</body>
+</html>
