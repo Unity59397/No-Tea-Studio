@@ -573,6 +573,11 @@
 	color: var(--c-on-primary);
 }
 
+.block-pop .tick-list li,
+.block-pop .tick-list li strong {
+	color: var(--c-on-primary);
+}
+
 .block-pop p {
 	font-family: var(--font-display);
 	font-size: clamp(1.15rem, 2.2vw, 1.4rem);
@@ -1787,6 +1792,11 @@ html[data-theme="dark"] .block-pop {
 
 html[data-theme="dark"] .block-pop h2,
 html[data-theme="dark"] .block-pop p {
+	color: var(--c-ink);
+}
+
+html[data-theme="dark"] .block-pop .tick-list li,
+html[data-theme="dark"] .block-pop .tick-list li strong {
 	color: var(--c-ink);
 }
 
