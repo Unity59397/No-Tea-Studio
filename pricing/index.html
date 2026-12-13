@@ -289,6 +289,21 @@
                 <button class="tool-btn nav-burger" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><span></span></button>
             </div>
         </nav>
+        <div class="offer-banner" id="offer-banner" role="region" aria-label="Limited-time pricing offer">
+            <div class="container offer-banner-inner">
+                <div class="offer-banner-copy">
+                    <p class="offer-banner-kicker">Limited-time offer</p>
+                    <h2>50% off Starter &amp; Standard, 20% off Premium</h2>
+                </div>
+                <div class="offer-countdown" aria-live="polite" aria-label="Time remaining">
+                    <div><strong id="countdown-days">0</strong><span>Days</span></div>
+                    <div><strong id="countdown-hours">0</strong><span>Hours</span></div>
+                    <div><strong id="countdown-minutes">0</strong><span>Minutes</span></div>
+                    <div><strong id="countdown-seconds">0</strong><span>Seconds</span></div>
+                </div>
+                <button class="offer-close" type="button" aria-label="Close offer banner">&times;</button>
+            </div>
+        </div>
     </header>
 
     <main id="main">
@@ -307,7 +322,6 @@
                     <li aria-current="page">Pricing</li>
                 </ol>
             </nav>
-                <p class="eyebrow">Pricing</p>
                 <h1 id="page-title">Simple, <span class="hl">Transparent</span> Pricing</h1>
                 <p class="lead">We believe pricing should be straightforward. No hidden fees, no surprise costs - just honest value for your investment.</p>
             </div>
@@ -317,10 +331,12 @@
             <div class="container">
                 <div class="price-grid">
                     <article class="price-card reveal">
+                        <p class="price-badge is-offer">50% off</p>
                         <h2>Starter</h2>
                         <p class="price-desc">Perfect for businesses just getting online</p>
                         <div class="price-figure">
-                            <span class="price-amount">£50</span>
+                            <span class="price-amount">£25</span>
+                            <span class="price-was"><s>£50</s></span>
                             <span class="price-note">Starting from</span>
                         </div>
                         <ul class="price-list">
@@ -335,11 +351,12 @@
                     </article>
 
                     <article class="price-card is-featured reveal">
-                        <p class="price-badge">Most Popular</p>
+                        <p class="price-badge is-offer">50% off</p>
                         <h2>Standard</h2>
                         <p class="price-desc">Our most popular choice</p>
                         <div class="price-figure">
-                            <span class="price-amount">£250</span>
+                            <span class="price-amount">£125</span>
+                            <span class="price-was"><s>£250</s></span>
                             <span class="price-note">Starting from</span>
                         </div>
                         <ul class="price-list">
@@ -355,10 +372,12 @@
                     </article>
 
                     <article class="price-card reveal">
+                        <p class="price-badge is-offer">20% off</p>
                         <h2>Premium</h2>
                         <p class="price-desc">For ambitious businesses</p>
                         <div class="price-figure">
-                            <span class="price-amount">£450+</span>
+                            <span class="price-amount">£360+</span>
+                            <span class="price-was"><s>£450+</s></span>
                             <span class="price-note">Completely custom</span>
                         </div>
                         <ul class="price-list">
@@ -556,5 +575,39 @@
     <script src="/cookie-consent.js"></script>
     <script src="/home.js"></script>
     <script src="/pages.js"></script>
+    <script>
+        (function () {
+            var banner = document.getElementById('offer-banner');
+            var closeButton = banner && banner.querySelector('.offer-close');
+            var target = new Date(new Date().getFullYear(), 0, 5, 23, 59, 59);
+
+            if (target.getTime() <= Date.now()) {
+                target = new Date(new Date().getFullYear() + 1, 0, 5, 23, 59, 59);
+            }
+
+            function updateCountdown() {
+                var remaining = Math.max(0, target.getTime() - Date.now());
+                var totalSeconds = Math.floor(remaining / 1000);
+                var days = Math.floor(totalSeconds / 86400);
+                var hours = Math.floor((totalSeconds % 86400) / 3600);
+                var minutes = Math.floor((totalSeconds % 3600) / 60);
+                var seconds = totalSeconds % 60;
+
+                document.getElementById('countdown-days').textContent = String(days);
+                document.getElementById('countdown-hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('countdown-minutes').textContent = String(minutes).padStart(2, '0');
+                document.getElementById('countdown-seconds').textContent = String(seconds).padStart(2, '0');
+            }
+
+            if (closeButton) {
+                closeButton.addEventListener('click', function () {
+                    banner.classList.add('is-hidden');
+                });
+            }
+
+            updateCountdown();
+            window.setInterval(updateCountdown, 1000);
+        }());
+    </script>
 </body>
 </html>

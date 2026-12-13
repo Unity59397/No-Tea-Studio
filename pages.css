@@ -811,6 +811,91 @@
 	color: var(--c-ink-soft);
 }
 
+.offer-banner {
+	border-top: 1.5px solid var(--c-line);
+	background: var(--c-accent);
+	color: var(--c-on-accent);
+}
+
+.offer-banner-inner {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 1.25rem 2rem;
+	min-height: 82px;
+	padding-top: 0.45rem;
+	padding-bottom: 0.45rem;
+	padding-right: 3.5rem;
+}
+
+.offer-banner-copy {
+	min-width: 0;
+}
+
+.offer-banner-kicker {
+	margin: 0 0 0.15rem;
+	font-size: 0.78rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.offer-banner-copy h2 {
+	margin: 0;
+	font-size: clamp(1.15rem, 2vw, 1.75rem);
+	line-height: 1.15;
+}
+
+.offer-countdown {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(58px, 1fr));
+	gap: 0.45rem;
+}
+
+.offer-countdown div {
+	display: grid;
+	place-items: center;
+	min-width: 58px;
+	padding: 0.35rem 0.4rem 0.3rem;
+	border: 1.5px solid color-mix(in srgb, var(--c-on-accent) 30%, transparent);
+	border-radius: 8px;
+	background: color-mix(in srgb, var(--c-surface) 16%, transparent);
+}
+
+.offer-countdown strong {
+	font-family: var(--font-display);
+	font-size: 1.35rem;
+	line-height: 1;
+}
+
+.offer-countdown span {
+	margin-top: 0.25rem;
+	font-size: 0.68rem;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+
+.offer-close {
+	position: absolute;
+	top: 50%;
+	right: 0;
+	width: 40px;
+	height: 40px;
+	transform: translateY(-50%);
+	border: 1.5px solid currentColor;
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	font-size: 1.65rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.offer-banner.is-hidden {
+	display: none;
+}
+
 .price-figure {
 	display: flex;
 	flex-wrap: wrap;
@@ -1342,6 +1427,17 @@
 }
 
 @media (max-width: 880px) {
+	.offer-banner-inner {
+		grid-template-columns: minmax(0, 1fr) auto;
+		gap: 0.75rem;
+		min-height: 82px;
+		padding-right: 3.5rem;
+	}
+
+	.offer-countdown {
+		width: min(100%, 18rem);
+	}
+
 	.about-layout,
 	.legal-layout {
 		grid-template-columns: 1fr;
@@ -1401,6 +1497,39 @@
 }
 
 @media (max-width: 560px) {
+	.offer-banner-inner {
+		grid-template-columns: 1fr;
+		gap: 0.45rem;
+		min-height: 0;
+		padding-top: 0.45rem;
+		padding-bottom: 0.45rem;
+		padding-right: 3.1rem;
+	}
+
+	.offer-banner-copy h2 {
+		font-size: 1.05rem;
+	}
+
+	.offer-countdown {
+		grid-template-columns: repeat(4, 1fr);
+		width: 100%;
+		gap: 0.25rem;
+	}
+
+	.offer-countdown div {
+		min-width: 0;
+		padding-inline: 0.2rem;
+	}
+
+	.offer-countdown strong {
+		font-size: 1.1rem;
+	}
+
+	.offer-close {
+		width: 34px;
+		height: 34px;
+	}
+
 	.mini-steps,
 	.cards-2 {
 		grid-template-columns: 1fr;
